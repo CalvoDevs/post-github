@@ -1,7 +1,7 @@
 ---
 name: github-post-diagrams
 description: "Trigger: README architecture diagram, ERD, Mermaid, Archify, diagrama, entidad relación, gráfico para post de GitHub. Choose and render repository diagrams."
-license: Apache-2.0
+license: MIT
 metadata:
   author: RamonsDka
   version: "1.0"
@@ -21,7 +21,7 @@ Use native Mermaid for small GitHub flows, `mmdc` for offline SVG from Mermaid, 
 
 ## Execution Steps
 
-1. Open the [diagram recipes](references/archify.md). Match the question to a native diagram type and inspect its installed schema and example.
+1. Use the [question-to-diagram table](references/choosing.md). Read the matching schema before copying a starter.
 2. Encode only facts you can verify. For an ERD, reconcile keys, nullability and uniqueness with database constraints.
 3. Export both themes and read the static diagram at README width before embedding.
 
@@ -31,4 +31,5 @@ Return source, render commands, light and dark outputs, and omitted or unverifie
 
 ## References
 
-- [Diagram recipes](references/archify.md)
+- [Archify setup and export](references/archify.md) · [Validated IR starters](references/archify-ir.md)
+- [GitHub-native Mermaid](references/mermaid.md) · [Embed dark/light assets](references/embedding.md)

@@ -9,7 +9,7 @@ for arg in "$@"; do
     --with-tools) with_tools=1 ;;
     --help|-h)
       printf '%s\n' 'Usage: bash install.sh [--dry-run] [--with-tools]' \
-        'Copy Post-GitHub skills. Override destinations with POST_GITHUB_AGENTS_SKILLS_DIR' \
+        'Copy Post-GitHub skills, authoring scripts and templates. Override destinations with POST_GITHUB_AGENTS_SKILLS_DIR' \
         'and POST_GITHUB_CLAUDE_SKILLS_DIR. Set SKIP_ARCHIFY=1 to skip the pinned checkout.' \
         '--with-tools installs missing optional CLI tools in user-level locations.'
       exit 0 ;;
@@ -44,7 +44,7 @@ for destination in "$agent_dir" "$claude_dir"; do
     [[ -f $skill/SKILL.md ]] || continue
     target=$destination/${skill##*/}
     if owned_skill "$target"; then
-      if ! diff -qr -x "$marker" -- "$skill" "$target" >/dev/null; then
+      if ! same_skill "$skill" "$target"; then
         printf 'Keeping modified skill: %s\n' "$target" >&2
       fi
     elif exists "$target"; then
@@ -52,6 +52,13 @@ for destination in "$agent_dir" "$claude_dir"; do
     else
       run mkdir -- "$target"
       run cp -R -- "$skill/." "$target/"
+      if [[ ${skill##*/} == github-post ]]; then
+        run mkdir -p -- "$target/assets" "$target/scripts"
+        run cp -R -- "$root/templates" "$target/assets/"
+        for script in "${toolkit_scripts[@]}"; do
+          run cp -- "$root/scripts/$script" "$target/scripts/"
+        done
+      fi
       if ((!dry)); then printf '%s\n' "$root" > "$target/$marker"; fi
     fi
   done

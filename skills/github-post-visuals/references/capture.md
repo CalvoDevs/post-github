@@ -1,15 +1,15 @@
 # Capture recipes
 
-The [Agent-Youtube sources](https://github.com/RamonsDka/agent-youtube/tree/main/docs/assets/src) show the accepted cover and terminal treatment. Its cover uses a dark radial background, a thin header rule, large type and ordered cards with one accent. Its terminal pages keep the captured text in `<pre>` with a title and scope line. Use the templates in the Post-GitHub checkout and substitute `{{PLACEHOLDERS}}`, escaping HTML in inserted text. Do not pass live credentials to a capture command.
+The [Agent-Youtube sources](https://github.com/RamonsDka/agent-youtube/tree/main/docs/assets/src) show the accepted cover and terminal treatment. Its cover uses a dark radial background, a thin header rule, large type and ordered cards with one accent. Its terminal pages keep the captured text in `<pre>` with a title and scope line. Use `assets/templates/` inside installed `github-post` (or `templates/` in the checkout) and substitute `{{PLACEHOLDERS}}`, escaping HTML in inserted text. Do not pass live credentials to a capture command.
 
 ## Local HTML
 
-Run from the Post-GitHub checkout (or substitute its absolute path for `scripts/`). After editing the source files in the target project's `docs/assets/src/`, render with:
+Set `skill_dir` to the installed `github-post` directory or the checkout root. From the target repository, edit the source files in `docs/assets/src/`, then render with:
 
 ```sh
-python3 scripts/render.py docs/assets/src/cover.htm docs/assets/cover.png --size 1600x800
-python3 scripts/render.py docs/assets/src/social-preview.htm docs/assets/social-preview.png --size 1280x640
-python3 scripts/render.py docs/assets/src/screenshot.htm docs/assets/screenshot.png --size 1200x800
+python3 "$skill_dir/scripts/render.py" docs/assets/src/cover.htm docs/assets/cover.png --size 1600x800
+python3 "$skill_dir/scripts/render.py" docs/assets/src/social-preview.htm docs/assets/social-preview.png --size 1280x640
+python3 "$skill_dir/scripts/render.py" docs/assets/src/screenshot.htm docs/assets/screenshot.png --size 1200x800
 ```
 
 The wrapper tries `POST_GITHUB_CHROME`, `chromium`, `google-chrome`, the Linux user Flatpak binary, then `flatpak run` with source and scratch directories shared. The raw command for a local file without spaces is:

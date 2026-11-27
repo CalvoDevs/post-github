@@ -6,7 +6,7 @@ Use a screenshot for a visible product feature, a small native Mermaid block for
 
 `bash install.sh` acquires only the `archify/` skill subtree of `tt-a1i/archify` at `d6b0f71f25a3337ed2fcd09c973cacf67be7baba` in `vendor/archify`. The skill itself is in `vendor/archify/archify`, also exposed as `archify` in the Agents and Claude skill directories. `SKIP_ARCHIFY=1` skips it. Use Node.js 18 or later and a local Chrome/Chromium. No npm install is needed inside this skill. Verify the checkout with `node vendor/archify/archify/bin/archify.mjs doctor`.
 
-Use `schema_version: 1`, the exact `diagram_type`, and `meta.title`. Set `meta.locale` to `en` for English. Use `meta.quality_profile: "showcase"` for publication or `"standard"` for a dense first pass. Set `meta.output` to a sensible output path relative to the working directory when using Archify directly. Read `schemas/<type>.schema.json` and any linked common definitions in the installed skill; don't treat this table as a substitute for validation.
+Use the schema version specified by the type (for example, the pinned workflow starter uses version 2), the exact `diagram_type`, and `meta.title`. Set `meta.locale` to `en` for English. Use `meta.quality_profile: "showcase"` for publication or `"standard"` for a dense first pass. Set `meta.output` to a sensible output path relative to the working directory when using Archify directly. Read `schemas/<type>.schema.json` and any linked common definitions in the installed skill; don't treat this table as a substitute for validation.
 
 | `diagram_type` | Main IR collections | Installed example in `examples/` |
 | --- | --- | --- |
@@ -32,14 +32,17 @@ These are native JSON types, not Mermaid or an automatic Mermaid conversion. Use
 
 ## Preview, export and embed
 
+From the target repo, set `skill_dir` to installed `github-post` (or the checkout root for the scripts) and `archify_dir` to the installed Archify skill root.
+
 ```sh
-python3 scripts/diagram.py docs/assets/src/orders.erd.json docs/assets/orders
+python3 "$skill_dir/scripts/diagram.py" docs/diagrams/src/orders.erd.json \
+  docs/diagrams/orders --archify-dir "$archify_dir"
 ```
 
 This produces `orders-dark.svg` and `orders-light.svg`, using the IR's `diagram_type` and quality. Use `--archify-dir` with another pinned checkout. The manual equivalent uses a local browser and preview in a scratch directory; wait for verified HTML, then stop preview with Ctrl-C before exporting:
 
 ```sh
-archify="$PWD/vendor/archify/archify"
+archify="$archify_dir"
 chrome=$(command -v chromium || command -v google-chrome || printf '%s\n' \
   "$HOME/.local/share/flatpak/app/com.google.Chrome/current/active/files/extra/chrome")
 export ARCHIFY_CHROME="$chrome"
@@ -55,9 +58,9 @@ The probed direct Flatpak binary needed `ARCHIFY_CHROME_NO_SANDBOX=1`. The shell
 ```html
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/orders-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/orders-light.svg">
-    <img src="docs/assets/orders-light.svg" alt="Orders and payments tables; each payment references one order, while an order allows zero or more payments.">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/orders-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/diagrams/orders-light.svg">
+    <img src="docs/diagrams/orders-light.svg" alt="Orders and payments tables; each payment references one order, while an order allows zero or more payments.">
   </picture>
   <br>
   <sub>Orders and payment references from the project migrations; no row values are shown.</sub>

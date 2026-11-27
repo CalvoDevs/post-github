@@ -1,7 +1,7 @@
 ---
 name: github-post
 description: "Trigger: README, GitHub post, repository landing page, post de GitHub, portada, publicar repositorio. Plan a repository post and verify it before publication."
-license: Apache-2.0
+license: MIT
 metadata:
   author: RamonsDka
   version: "1.0"
@@ -25,11 +25,11 @@ Match the register to the repo. Keep the tagline under 120 characters and the li
 
 ## Execution Steps
 
-1. Read the [workflow](references/workflow.md) and pick a skeleton from the Post-GitHub checkout.
-2. Apply `github-post-header`; build an index covering every H2.
+1. Read the [workflow](references/workflow.md) and pick a README template in `<skill-dir>/assets/templates/`.
+2. Use the [section catalog](references/section-catalog.md) and `github-post-header`; index every H2.
 3. List the asset sources and captions. Use `github-post-visuals` for captures and `github-post-diagrams` only where a diagram answers a reader question.
 4. Run `github-post-lint` and check both GitHub themes.
-5. Finish the publish checklist: matching About and tagline, topics, 1280×640 social preview under 1 MB, license and privacy scan of every image. Ask before taking any publish action.
+5. Grade the post with the [review rubric](references/review-rubric.md). Offer only relevant [proposals](references/proposals.md) and ask before publishing.
 
 ## Output Contract
 
@@ -37,4 +37,4 @@ Return the register, changed files, checks run and remaining publish steps.
 
 ## References
 
-- [Workflow and publish checklist](references/workflow.md)
+- [Workflow, installed toolkit and publish checklist](references/workflow.md)

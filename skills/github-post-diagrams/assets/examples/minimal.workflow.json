@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": { "title": "Draft approval", "output": "draft.html", "quality_profile": "standard" },
+  "lanes": [{ "id": "review", "label": "Reviewer" }, { "id": "drafting", "label": "Drafting tool" }],
+  "nodes": [
+    { "id": "draft", "lane": "drafting", "col": 0, "type": "backend", "label": "Prepare draft" },
+    { "id": "gate", "lane": "review", "col": 1, "type": "security", "label": "Review draft" },
+    { "id": "publish", "lane": "drafting", "col": 2, "type": "backend", "label": "Publish" },
+    { "id": "hold", "lane": "review", "col": 2, "type": "external", "label": "Keep as draft" }
+  ],
+  "mainPath": ["draft", "gate", "publish"],
+  "edges": [
+    { "id": "submit", "from": "draft", "to": "gate" },
+    { "id": "accept", "from": "gate", "to": "publish", "label": "Approved", "variant": "emphasis" },
+    { "id": "decline", "from": "gate", "to": "hold", "label": "No approval", "role": "branch" }
+  ]
+}

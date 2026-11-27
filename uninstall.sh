@@ -8,7 +8,7 @@ for arg in "$@"; do
     --help|-h)
       printf '%s\n' 'Usage: bash uninstall.sh [--dry-run]' \
         'Use the same destination and state overrides as install.sh.' \
-        'Remove owned skills and optional tools; keep pre-existing and edited skills.'
+        'Remove owned skills and optional tools; keep pre-existing skills or those with edited files, including scripts and templates.'
       exit 0 ;;
     *) printf 'Unknown option: %s\n' "$arg" >&2; exit 2 ;;
   esac
@@ -19,7 +19,7 @@ for destination in "$agent_dir" "$claude_dir"; do
     [[ -f $skill/SKILL.md ]] || continue
     target=$destination/${skill##*/}
     if owned_skill "$target"; then
-      if diff -qr -x "$marker" -- "$skill" "$target" >/dev/null; then
+      if same_skill "$skill" "$target"; then
         run rm -r -- "$target"
       else
         printf 'Keeping modified skill: %s\n' "$target" >&2

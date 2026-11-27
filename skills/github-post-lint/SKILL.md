@@ -1,7 +1,7 @@
 ---
 name: github-post-lint
 description: "Trigger: README lint, broken links, markdownlint, lychee, revisar README, enlaces rotos, validar post de GitHub. Run the repository post checks."
-license: Apache-2.0
+license: MIT
 metadata:
   author: RamonsDka
   version: "1.0"
@@ -21,7 +21,7 @@ Set `--register craft` or `--register ramonsdev` for a single register. Omit the
 
 ## Execution Steps
 
-1. Run `python3 scripts/readme_lint.py README.md` from the Post-GitHub checkout, supplying the target README path and register as needed.
+1. Run `python3 <github-post-dir>/scripts/readme_lint.py README.md` with the target README path and register.
 2. Run lychee and markdownlint-cli2 in the target repository. Use [Lint gates](references/lint.md) for flags, rule IDs and exclusions.
 3. Follow the TOC and inspect the images on GitHub in both themes.
 
@@ -31,4 +31,4 @@ Report the commands, exit codes, genuine findings and reasons for any exclusions
 
 ## References
 
-- [Lint gates](references/lint.md)
+- [Rule IDs, repairs, tool configs and example Actions workflow](references/lint.md)

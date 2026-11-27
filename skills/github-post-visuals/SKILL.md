@@ -1,7 +1,7 @@
 ---
 name: github-post-visuals
 description: "Trigger: README cover, screenshot, social preview, portada, captura de terminal, imagen para post de GitHub. Capture and check README images."
-license: Apache-2.0
+license: MIT
 metadata:
   author: RamonsDka
   version: "1.0"
@@ -13,7 +13,7 @@ Use when creating a cover, terminal still, product screenshot or social preview 
 
 ## Hard Rules
 
-Use long, literal alt text that names the visible panels, text and values readers need. Use explicit empty alt for decoration only. Put provenance in the visible caption and check every exported image for private data.
+Write literal alt text that names the visible panels, text and values readers need. Use explicit empty alt for decoration only. Put provenance in the visible caption and check every exported image for private data.
 
 ## Decision Gates
 
@@ -31,4 +31,7 @@ Return source and output paths, exact render commands, provenance and any redact
 
 ## References
 
-- [Capture recipes and privacy checklist](references/capture.md)
+- [Capture commands and installed templates](references/capture.md)
+- [Cover design](references/cover-design.md) · [Alt text and captions](references/alt-and-captions.md)
+- [Privacy checklist](references/privacy-checklist.md) · [Optimization](references/optimization.md)
+- [Terminal stills, fixtures and recordings](references/terminal-captures.md)

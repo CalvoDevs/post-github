@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": { "title": "Fetch a report", "output": "request.html", "quality_profile": "standard" },
+  "participants": [
+    { "id": "client", "type": "frontend", "label": "Client" },
+    { "id": "api", "type": "backend", "label": "Report API" }
+  ],
+  "messages": [
+    { "id": "request", "from": "client", "to": "api", "y": 160, "label": "GET /report" },
+    { "id": "response", "from": "api", "to": "client", "y": 220, "label": "200 JSON", "variant": "return" }
+  ]
+}

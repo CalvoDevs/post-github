@@ -1,6 +1,6 @@
 # Header recipes
 
-Use the corresponding `templates/README.*.md` in the Post-GitHub checkout. Fill in the placeholders before linting. Do not use an upstream product name, brand or badge without permission.
+Use the corresponding `assets/templates/README.*.md` inside installed `github-post` (or `templates/` in its source checkout). The order below follows [SoundCraft](https://github.com/storytold/soundcraft) and the [ramonsdev style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#ramonsdev). Fill in the placeholders before linting. Do not use an upstream product name, brand or badge without permission.
 
 ## Craft
 

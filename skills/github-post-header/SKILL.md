@@ -1,7 +1,7 @@
 ---
 name: github-post-header
 description: "Trigger: README header, badge row, contents index, cabecera, insignias, índice, post de GitHub. Assemble craft and ramonsdev README headers."
-license: Apache-2.0
+license: MIT
 metadata:
   author: RamonsDka
   version: "1.0"
@@ -21,7 +21,7 @@ Use semantic flat-square badges for craft and a separate Discord badge. Allow re
 
 ## Execution Steps
 
-1. Copy the matching README skeleton from the Post-GitHub checkout and replace its placeholders.
+1. Copy the matching README template from the `github-post` toolkit (`assets/templates/`); replace its placeholders.
 2. Put the same visible tagline in the header and About. Keep it under 120 characters.
 3. Compute index anchors after the body is written. Open every one on GitHub, including duplicate headings with suffixes.
 
@@ -31,4 +31,6 @@ Return header assets, register, and any missing screenshot or badge evidence.
 
 ## References
 
-- [Header recipes](references/headers.md)
+- [Header order](references/headers.md)
+- [Badge syntax, palettes and examples](references/badges.md)
+- [Copyable header, alert and gallery blocks](references/snippets.md)
