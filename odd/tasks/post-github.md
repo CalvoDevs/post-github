@@ -16,11 +16,11 @@ Workspace: ~/p/post-github (git, branch main).
 
 - T1 [S1] research: user's repos style analysis — explore — commit:
 - T2 [S2,S5] research: archify + external tools/techniques — explore — commit:
-- T3 [S1,S2,S5] save research docs — writer — commit:
-- T4 [S3,S4] skills + scripts + templates + tests — writer — commit:
-- T4b [S3] enrich skills (self-contained toolkit, snippet library, examples, techniques, proposals) — writer — commit:
+- T3 [S1,S2,S5] save research docs — writer — commit: 67c477f
+- T4 [S3,S4] skills + scripts + templates + tests — writer — commit: 8c2bbc1
+- T4b [S3] enrich skills (self-contained toolkit, snippet library, examples, techniques, proposals) — writer — commit: 066d04e
 - T5 [S3] global install + verify — parent
-- T6 [S6] README (dogfooding skills), cover, diagrams, screenshots — writer — commit:
+- T6 [S6] README (dogfooding skills), cover, diagrams, screenshots — writer — commit: 3b7b41d
 - T7 [S6] publish public repo — parent
 
 ## Log
