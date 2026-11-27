@@ -13,6 +13,16 @@ freeze --execute 'git --version' --window -o docs/assets/tool-version.png
 
 Do take a still for a static result like `67 WORKABLE`. Don't ship a recording of a prompt waiting for input.
 
+On the Linux machine used to build Post-GitHub (freeze v0.2.2, 2026-11-28), PNG output crashed with a Go runtime error (`SIGSEGV`, then `fatal error: runtime: split stack overflow`), including with `--execute`. SVG output worked. If PNG output crashes for you too, write an SVG, reference it from a local HTML page and render that page with Chrome:
+
+```sh
+freeze docs/assets/src/demo.txt --window --theme github-dark -o docs/assets/src/demo.svg
+# docs/assets/src/demo.htm contains <img src="demo.svg" alt=""> plus a title and scope line.
+python3 "$skill_dir/scripts/render.py" docs/assets/src/demo.htm docs/assets/demo.png --size 1200x760
+```
+
+The SVG embeds its font, so expect a few hundred KB; keep it under `docs/assets/src/` as the source, not as the README asset.
+
 ## VHS for movement
 
 VHS uses a tape and needs `ttyd` and `ffmpeg`. The minimal tape below uses fixed sample text, not a claimed real run. Save the tape under `docs/assets/src/` and run `vhs docs/assets/src/demo.tape` from the repo root.

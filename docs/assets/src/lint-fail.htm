@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>readme_lint.py on the failing fixture</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; padding: 54px 56px; background: #0a121e; color: #e4edfa; font-family: system-ui, sans-serif; }
+  main { max-width: 1088px; margin: auto; border: 1px solid #344861; border-radius: 14px; overflow: hidden; background: #111d2c; }
+  header { padding: 24px 30px; background: #19283b; }
+  h1 { margin: 0; font-size: 30px; }
+  p { margin: 8px 0 0; color: #b6c9df; font-size: 17px; }
+  pre { margin: 0; padding: 26px 30px 34px; font: 19px/1.5 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .label { color: #a2ebca; }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>readme_lint.py on the failing fixture</h1><p>Recorded run, 2026-11-28 · tests/fixtures/fail.md · exit 1</p></header>
+  <pre><span class="label">$ python3 ~/.agents/skills/github-post/scripts/readme_lint.py tests/fixtures/fail.md</span>
+tests/fixtures/fail.md:2: [tagline] Tagline must be under 120 characters (found 130).
+tests/fixtures/fail.md:5: [hero-caption] Give the hero image an adjacent provenance caption.
+tests/fixtures/fail.md:5: [relative-target] Missing relative target: missing.png
+tests/fixtures/fail.md:7: [anchor-target] Unresolved anchor: #wrong
+tests/fixtures/fail.md:9: [index-coverage] Missing from the header index: #install
+tests/fixtures/fail.md:11: [image-alt] Image needs literal alt text, or explicit empty alt for decoration.
+tests/fixtures/fail.md:11: [relative-target] Missing relative target: missing.md
+tests/fixtures/fail.md:12: [image-alt] Image needs literal alt text, or explicit empty alt for decoration.
+tests/fixtures/fail.md:17: [index-coverage] Missing from the header index: #license
+tests/fixtures/fail.md:17: [license-last] Move License to the last H2.
+tests/fixtures/fail.md:21: [index-coverage] Missing from the header index: #credits
+
+(exit 1)</pre>
+</main>
+</body>
+</html>

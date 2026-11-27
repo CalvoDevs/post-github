@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "From register choice to publish checklist",
+    "output": "publish.html",
+    "locale": "en",
+    "feedback_links": false,
+    "quality_profile": "showcase",
+    "legend": { "mode": "hidden" }
+  },
+  "lanes": [
+    { "id": "author", "label": "Author" },
+    { "id": "check", "label": "Checks" },
+    { "id": "owner", "label": "Owner", "variant": "exception" }
+  ],
+  "mainPath": ["register", "header", "visuals", "diagrams", "lint", "checklist", "ready"],
+  "nodes": [
+    { "id": "register", "lane": "author", "col": 0, "type": "frontend", "label": "Pick a register", "sublabel": "craft, ramonsdev, hybrid" },
+    { "id": "header", "lane": "author", "col": 1, "type": "frontend", "label": "Header", "sublabel": "logo, badges, index" },
+    { "id": "visuals", "lane": "author", "col": 2, "type": "frontend", "label": "Visuals", "sublabel": "cover, captures" },
+    { "id": "diagrams", "lane": "author", "col": 3, "type": "frontend", "label": "Diagrams", "sublabel": "Archify or Mermaid" },
+    { "id": "lint", "lane": "check", "col": 4, "type": "backend", "label": "Lint", "sublabel": "readme_lint, lychee" },
+    { "id": "checklist", "lane": "check", "col": 5, "type": "security", "label": "Publish checklist", "sublabel": "themes, privacy" },
+    { "id": "fix", "lane": "check", "col": 3, "type": "messagebus", "label": "Fix findings", "sublabel": "no rule disabled" },
+    { "id": "ready", "lane": "owner", "col": 5, "type": "security", "label": "Ask the owner", "sublabel": "before publishing" }
+  ],
+  "edges": [
+    { "id": "register-header", "from": "register", "to": "header", "role": "main" },
+    { "id": "header-visuals", "from": "header", "to": "visuals", "role": "main" },
+    { "id": "visuals-diagrams", "from": "visuals", "to": "diagrams", "role": "main" },
+    { "id": "diagrams-lint", "from": "diagrams", "to": "lint", "role": "main" },
+    { "id": "lint-checklist", "from": "lint", "to": "checklist", "role": "main", "label": "clean" },
+    { "id": "checklist-ready", "from": "checklist", "to": "ready", "role": "main", "label": "pass" },
+    { "id": "lint-fix", "from": "lint", "to": "fix", "role": "error", "label": "findings" },
+    { "id": "fix-header", "from": "fix", "to": "header", "role": "return", "label": "revise" }
+  ]
+}

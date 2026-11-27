@@ -51,7 +51,7 @@ node bin/archify.mjs preview erd examples/orders.erd.json /tmp/ay-erd.html --qua
 | `ARCHIFY_CHROME=$CHROME_PATH node bin/export-svg.mjs /tmp/ay-erd.html /tmp/ay-erd.svg` | [obs] The Flatpak wrapper launched Chrome, but navigation to the temporary file failed: `Chrome navigation failed: net::ERR_FILE_NOT_FOUND` |
 | `ARCHIFY_CHROME=~/.local/share/flatpak/app/com.google.Chrome/current/active/files/extra/chrome ARCHIFY_CHROME_NO_SANDBOX=1 node bin/export-svg.mjs /tmp/ay-erd.html /tmp/ay-erd.svg` | [obs] The direct Flatpak binary exported a 212 KB SVG with a legend and PK/FK/UK markings. |
 
-[gap] The probe summary calls the rendering a “5-table ERD” and lists six names: `customer`, `order`, `payment`, `inventory`, `product` and `order_item`. The table count is unresolved without checking the artifact. [gap] This probe established ERD export only; it did not exercise architecture or sequence export.
+[obs] The rendered ERD has six tables: `customer`, `order`, `payment`, `inventory`, `product` and `order_item`. The probe summary's “5-table ERD” was a miscount, corrected after the parent opened the rendered PNG. [gap] This probe established ERD export only; it did not exercise architecture or sequence export. [obs] On 2026-11-28 the Post-GitHub README build exported architecture, workflow and ERD SVGs through `scripts/diagram.py`; see [methodology](../methodology.md).
 
 ## Tools by role
 
@@ -102,7 +102,7 @@ node bin/archify.mjs preview erd examples/orders.erd.json /tmp/ay-erd.html --qua
 | --- | --- | --- | --- | --- | --- |
 | [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) | Native rendered diagrams and maps | Markdown fences: `mermaid`, `geojson`, `topojson`, ASCII `stl` | GitHub feature | ADOPT | [obs] The docs list these for Markdown files, issues, discussions, PRs and wikis. Alerts appear in sampled READMEs; archify uses `<picture>` for dark/light assets. [gap] Math, footnotes, `<details>` and attachment documentation were not fetched in T2. |
 | [standard-readme](https://raw.githubusercontent.com/RichardLitt/standard-readme/main/spec.md) | README section order and lint reference | Read the spec | [gap] Not checked | ADOPT | [obs] Title → optional banner/badges → short description → TOC → Security/Background → Install → Usage → extras/API/maintainers/thanks → Contributing → License. Spec calls for a description under 120 characters matching package and repo About, TOC for files of 100 lines or more covering every H2, license last with SPDX ID or `SEE LICENSE IN …`, and no broken links. [inf] Use as a reference beneath the chosen register. |
-| [Art of README](https://github.com/hackergrrl/art-of-readme), [readme.so](https://readme.so/), [awesome-readme](https://github.com/matiassingers/awesome-readme) | Examples and prose references | Read or browse | [gap] Not checked | OPTIONAL | [gap] Not fetched in T2. [inf] Inspiration only; not a gate. |
+| Art of README, [readme.so](https://readme.so/), [awesome-readme](https://github.com/matiassingers/awesome-readme) | Examples and prose references | Read or browse | [gap] Not checked | OPTIONAL | [gap] Not fetched in T2. [obs] On 2026-11-28 lychee got 404 for the Art of README URL `github.com/hackergrrl/art-of-readme`; the link was removed and no replacement was verified. [inf] Inspiration only; not a gate. |
 
 ### Lint and QA
 

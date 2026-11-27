@@ -60,7 +60,7 @@ lychee --offline README.md 'docs/**/*.md'
 lychee README.md 'docs/**/*.md'
 ```
 
-Quote globs so the tools expand them; omit the docs glob for a repo without docs. Compare local versus remote failures, recheck temporary rate limits and follow redirects in the browser.
+Quote globs so the tools expand them; omit the docs glob for a repo without docs. `install.sh --with-tools` puts lychee in `~/.cargo/bin` and markdownlint-cli2 in `~/.local/bin`. If either is missing from PATH in the agent's shell, call it by full path (`~/.cargo/bin/lychee`, `~/.local/bin/markdownlint-cli2`) or add both directories to PATH. Compare local versus remote failures, recheck temporary rate limits and follow redirects in the browser.
 
 ## Optional Actions workflow
 

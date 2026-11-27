@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The repository test suite</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; padding: 54px 56px; background: #0a121e; color: #e4edfa; font-family: system-ui, sans-serif; }
+  main { max-width: 1088px; margin: auto; border: 1px solid #344861; border-radius: 14px; overflow: hidden; background: #111d2c; }
+  header { padding: 24px 30px; background: #19283b; }
+  h1 { margin: 0; font-size: 30px; }
+  p { margin: 8px 0 0; color: #b6c9df; font-size: 17px; }
+  pre { margin: 0; padding: 26px 30px 34px; font: 19px/1.5 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .label { color: #a2ebca; }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>The repository test suite</h1><p>Recorded run, 2026-11-28 · Python 3.12.3 · Archify example test enabled</p></header>
+  <pre><span class="label">$ ARCHIFY_DIR=$PWD/vendor/archify/archify python3 -B -m unittest discover -s tests -p &#x27;test_*.py&#x27; -v</span>
+test_validate_examples (test_archify_examples.ArchifyExamples.test_validate_examples) ... ok
+test_clean (test_readme_lint.ReadmeLint.test_clean) ... ok
+test_disable_and_default_register (test_readme_lint.ReadmeLint.test_disable_and_default_register) ... ok
+test_findings (test_readme_lint.ReadmeLint.test_findings) ... ok
+test_ramonsdev_badges_banner_and_hero (test_readme_lint.ReadmeLint.test_ramonsdev_badges_banner_and_hero) ... ok
+test_tagline_boundary_and_missing_license (test_readme_lint.ReadmeLint.test_tagline_boundary_and_missing_license) ... ok
+test_usage_errors (test_readme_lint.ReadmeLint.test_usage_errors) ... ok
+test_capture_and_usage (test_render.Render.test_capture_and_usage) ... ok
+test_diagram_rejects_unknown_type (test_render.Render.test_diagram_rejects_unknown_type) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.801s
+
+OK</pre>
+</main>
+</body>
+</html>

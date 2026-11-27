@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="48" viewBox="0 0 270 48">
+  <rect x="4" y="3" width="32" height="42" rx="6" fill="#2a1d33" stroke="#c77dff" stroke-width="2"/>
+  <rect x="4" y="3" width="32" height="11" rx="6" fill="#ff8fc3"/>
+  <rect x="4" y="9" width="32" height="5" fill="#ff8fc3"/>
+  <path d="M10 21h20M10 27h15M10 33h18" stroke="#e9dcf2" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="38" cy="38" r="9" fill="#7ee0a0"/>
+  <path d="M33.5 38l3 3 6-6.5" fill="none" stroke="#1a1020" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="34" fill="#ffffff" font-family="system-ui, sans-serif" font-size="29" font-weight="750">Post-GitHub</text>
+</svg>

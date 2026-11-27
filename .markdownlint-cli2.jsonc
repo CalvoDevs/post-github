@@ -1,0 +1,17 @@
+// Copied from skills/github-post-lint/references/lint.md.
+// MD013: badge rows, image attributes and tables are long by design.
+// MD041: the README opens with a logo <picture>; the HTML <h1> follows it.
+// MD033: only the HTML elements the README header, picture and table blocks use.
+{
+  "config": {
+    "MD013": false,
+    "MD041": false,
+    "MD033": {
+      "allowed_elements": [
+        "a", "b", "br", "details", "div", "figcaption", "figure", "h1", "h2", "h3", "i", "img", "kbd",
+        "code", "p", "picture", "source", "strong", "sub", "summary", "table", "tbody", "td", "th", "thead", "tr"
+      ]
+    }
+  },
+  "globs": ["README.md", "docs/**/*.md"]
+}
