@@ -1,0 +1,28 @@
+# Post-GitHub
+
+Skills, tools and docs that encode RamonsDka's preferred style for GitHub repository "posts" (README cover, index, screenshots, generated images, diagrams/ERD), installed globally, then published as a public repo built with its own techniques.
+Workspace: ~/p/post-github (git, branch main).
+
+## Specs
+
+- S1: "revise todos los ultimos post de mi gh y vea como estan construidos con sus indices, capturas, generacion de imagenes, graficos tipo ERD" — style analysis of RamonsDka's recent public repos (own + favored forks: soundcraft, filmcraft, artcraft, gridcraft, designcraft, wordcraft, vectorcraft, photocraft, cadcraft, agent-youtube, notebooklm-gentle-mcp, gentle-supervisores, gs3-sidebar) saved as docs/research/.
+- S2: "puedes usar archify [https://github.com/tt-a1i/archify] para esto" — archify evaluated and integrated for architecture/ERD diagrams.
+- S3: "quiero que generes skills de esto como me gustan los posts de gh todas esas reglas, instrucciones, recomendaciones, ect... alfo super surrado, detallado, con herramientas, recomendaciones, tecnicas, propuestas, tools, ect..." — skill set (SKILL.md with valid frontmatter) with rules, checklists, templates, tooling scripts; installed globally (~/.agents/skills).
+- S4: "en este directorio guarde todo lo retacionado a esto ... se llamaria Post-GitHub /home/rdk/p/post-github/ aqui tendriamos todo, las skills, documentacion, git, todo"
+- S5: "puedes hacer una investigacion a ver si encuentras otras cosas que se peudan agregar, integrar, ect..." — research of additional tools/techniques, documented with adopt/skip decisions.
+- S6: "luego cundo tengamos algo super currado y bueno pues creamos otro post de gitub sobre esto con esas mismas tecnicas, publico." — public GitHub repo RamonsDka/post-github whose README follows the skills.
+
+## Tasks
+
+- T1 [S1] research: user's repos style analysis — explore — commit:
+- T2 [S2,S5] research: archify + external tools/techniques — explore — commit:
+- T3 [S1,S2,S5] save research docs — writer — commit:
+- T4 [S3,S4] skills + scripts + templates + tests — writer — commit:
+- T5 [S3] global install + verify — parent
+- T6 [S6] README (dogfooding skills), cover, diagrams, screenshots — writer — commit:
+- T7 [S6] publish public repo — parent
+
+## Log
+
+- L2: Evidence/decisions (parent): research handoffs at /tmp/post-github-research/T1-style-catalog.md and T2-tools-survey.md. Two registers: "craft" (storytold upstream, EN, flat-square static badges, real screenshot hero, [!NOTE], anchor index, 2-col screenshot tables, no diagrams) and "ramonsdev" (user's own, ES voseo, banner.svg, for-the-badge rows labelColor 1a1020 palette #ff8fc3 #c77dff #7ee0a0, community row, [!IMPORTANT] what/where/when tested, public odd/, privacy checklist for screenshots). archify pinned tt-a1i/archify@d6b0f71f25a3337ed2fcd09c973cacf67be7baba (sparse dir `archify/`, 25 MB); `archify doctor` OK; ERD export works ONLY with ARCHIFY_CHROME=<flatpak>/files/extra/chrome direct binary + ARCHIFY_CHROME_NO_SANDBOX=1; the Flatpak wrapper fails (ERR_FILE_NOT_FOUND for /tmp files). Public Post-GitHub README: English, hybrid like agent-youtube (accepted by user).
+- L1: cuando termines de todo eso, quiero que revise todos los ultimos post de mi gh y vea como estan construidos con sus indices, capturas, generacion de imagenes, graficos tipo ERD, puedes usar archify [https://github.com/tt-a1i/archify] para esto, ect.. y quiero que generes skills de esto como me gustan los post de gh todas esas reglas, instrucciones, recomendaciones, ect... alfo super surrado, detallado, con herramientas, recomendaciones, tecnicas, propuestas, tools, ect... esto ahora se me ocurrio una idea y quiero que en este directorio guarde todo lo retacionado a esto que te acabo de pedir, se llamaria Post-GitHub /home/rdk/p/post-github/ aqui tendriamos todo, las skills, documentacion, git, todo, y luego cundo tengamos algo super currado y bueno pues creamos otro post de gitub sobre esto con esas mismas tecnicas, publico. / puedes hacer una investigacion a ver si encuentras otras cosas que se peudan agregar, integrar, ect... / procede
