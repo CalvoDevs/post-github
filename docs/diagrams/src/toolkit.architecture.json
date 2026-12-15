@@ -2,41 +2,30 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "What ships with Post-GitHub",
+    "title": "What runs where",
     "output": "toolkit.html",
     "locale": "en",
     "feedback_links": false,
-    "quality_profile": "showcase",
-    "legend": { "mode": "hidden" }
+    "quality_profile": "standard",
+    "legend": {
+      "mode": "hidden"
+    }
   },
-  "layout": { "mode": "auto" },
+  "layout": {
+    "mode": "auto"
+  },
   "components": [
-    { "id": "skills", "type": "frontend", "label": "Five skills", "sublabel": "SKILL.md rules" },
-    { "id": "refs", "type": "backend", "label": "References", "sublabel": "19 Markdown guides" },
-    { "id": "templates", "type": "backend", "label": "Templates", "sublabel": "2 READMEs, 3 HTML" },
-    { "id": "scripts", "type": "backend", "label": "Python scripts", "sublabel": "lint, render, diagram" },
-    { "id": "archify", "type": "external", "label": "Archify", "sublabel": "IR to SVG" },
-    { "id": "chrome", "type": "external", "label": "Chrome", "sublabel": "headless render" },
-    { "id": "capture", "type": "external", "label": "freeze, mmdc", "sublabel": "terminal, Mermaid" },
-    { "id": "checks", "type": "external", "label": "Link and MD checks", "sublabel": "lychee, markdownlint-cli2" },
-    { "id": "oxipng", "type": "external", "label": "oxipng", "sublabel": "PNG optimizer" },
-    { "id": "post", "type": "database", "label": "README and assets", "sublabel": "docs/assets, docs/diagrams" }
+    { "id": "agent", "type": "frontend", "label": "Agent host", "sublabel": "Pi or Claude Code" },
+    { "id": "skills", "type": "backend", "label": "Six skills", "sublabel": "includes github-post-stack" },
+    { "id": "scripts", "type": "backend", "label": "Local scripts", "sublabel": "lint, render, export" },
+    { "id": "tools", "type": "external", "label": "Render tools", "sublabel": "Chrome, Archify, stack-diagram" },
+    { "id": "post", "type": "external", "label": "GitHub", "sublabel": "README and its assets" }
   ],
   "connections": [
-    { "id": "skills-refs", "from": "skills", "to": "refs", "label": "link" },
-    { "id": "skills-templates", "from": "skills", "to": "templates", "label": "copy" },
-    { "id": "skills-scripts", "from": "skills", "to": "scripts", "label": "run" },
-    { "id": "scripts-archify", "from": "scripts", "to": "archify", "label": "diagram.py" },
-    { "id": "scripts-chrome", "from": "scripts", "to": "chrome", "label": "render.py" },
-    { "id": "refs-capture", "from": "refs", "to": "capture", "label": "recipes" },
-    { "id": "refs-checks", "from": "refs", "to": "checks", "label": "configs" },
-    { "id": "refs-oxipng", "from": "refs", "to": "oxipng", "label": "flags" },
-    { "id": "archify-post", "from": "archify", "to": "post", "label": "SVG" },
-    { "id": "chrome-post", "from": "chrome", "to": "post", "label": "PNG" },
-    { "id": "capture-post", "from": "capture", "to": "post", "label": "SVG" },
-    { "id": "templates-post", "from": "templates", "to": "post", "label": "skeleton" },
-    { "id": "checks-post", "from": "checks", "to": "post", "label": "check" },
-    { "id": "oxipng-post", "from": "oxipng", "to": "post", "label": "shrink" },
-    { "id": "scripts-post", "from": "scripts", "to": "post", "label": "readme_lint.py" }
+    { "id": "agent-skills", "from": "agent", "to": "skills", "label": "load" },
+    { "id": "skills-scripts", "from": "skills", "to": "scripts", "label": "guide" },
+    { "id": "scripts-tools", "from": "scripts", "to": "tools", "label": "call" },
+    { "id": "skills-tools", "from": "skills", "to": "tools", "label": "stack recipe" },
+    { "id": "agent-post", "from": "agent", "to": "post", "label": "with approval" }
   ]
 }

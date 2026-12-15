@@ -2,256 +2,104 @@
   "schema_version": 1,
   "diagram_type": "erd",
   "meta": {
-    "title": "How the skill pack is organized",
-    "subtitle": "Conceptual model of the files in this repository. There is no database.",
+    "title": "What a skill bundles",
+    "subtitle": "Conceptual file model · no database",
     "output": "skill-pack.html",
     "locale": "en",
     "feedback_links": false,
-    "quality_profile": "showcase",
+    "quality_profile": "standard",
     "legend": {
       "mode": "hidden"
     }
   },
   "layout": {
     "mode": "grid",
-    "origin": [
-      40,
-      48
-    ],
-    "gapX": 100,
-    "gapY": 82,
-    "rowH": 27
+    "gapX": 95,
+    "gapY": 60
   },
   "entities": [
     {
-      "id": "tool",
-      "label": "Tool",
-      "row": 0,
-      "col": 1,
-      "attributes": [
-        {
-          "name": "id",
-          "type": "identifier",
-          "key": "pk"
-        },
-        {
-          "name": "command",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "id": "rule",
-      "label": "Rule",
-      "row": 1,
-      "col": 0,
-      "attributes": [
-        {
-          "name": "id",
-          "type": "identifier",
-          "key": "pk"
-        },
-        {
-          "name": "reference_id",
-          "type": "identifier",
-          "key": "fk",
-          "references": "reference.id"
-        },
-        {
-          "name": "rule_id",
-          "type": "text"
-        },
-        {
-          "name": "script_id",
-          "type": "identifier",
-          "key": "fk",
-          "references": "script.id"
-        }
-      ]
-    },
-    {
-      "id": "script",
-      "label": "Script",
-      "row": 1,
-      "col": 1,
-      "attributes": [
-        {
-          "name": "id",
-          "type": "identifier",
-          "key": "pk"
-        },
-        {
-          "name": "skill_id",
-          "type": "identifier",
-          "key": "fk",
-          "references": "skill.id"
-        },
-        {
-          "name": "file",
-          "type": "path"
-        }
-      ]
-    },
-    {
-      "id": "asset",
-      "label": "Asset",
-      "row": 1,
-      "col": 2,
-      "attributes": [
-        {
-          "name": "id",
-          "type": "identifier",
-          "key": "pk"
-        },
-        {
-          "name": "script_id",
-          "type": "identifier",
-          "key": "fk",
-          "references": "script.id"
-        },
-        {
-          "name": "file",
-          "type": "path"
-        }
-      ]
-    },
-    {
-      "id": "reference",
-      "label": "Reference",
-      "row": 2,
-      "col": 0,
-      "attributes": [
-        {
-          "name": "id",
-          "type": "identifier",
-          "key": "pk"
-        },
-        {
-          "name": "skill_id",
-          "type": "identifier",
-          "key": "fk",
-          "references": "skill.id"
-        },
-        {
-          "name": "file",
-          "type": "path"
-        }
-      ]
-    },
-    {
       "id": "skill",
       "label": "Skill",
-      "row": 2,
-      "col": 1,
+      "tag": "Skill docs",
+      "row": 0,
+      "col": 0,
       "attributes": [
         {
-          "name": "id",
-          "type": "identifier",
+          "name": "name",
+          "type": "slug",
           "key": "pk"
         },
         {
-          "name": "name",
-          "type": "text"
+          "name": "instructions",
+          "type": "SKILL.md"
+        }
+      ]
+    },
+    {
+      "id": "guide",
+      "label": "Guide",
+      "tag": "Skill docs",
+      "row": 1,
+      "col": 0,
+      "attributes": [
+        {
+          "name": "path",
+          "type": "path",
+          "key": "pk"
+        },
+        {
+          "name": "skill_name",
+          "type": "slug",
+          "key": "fk",
+          "references": "skill.name"
         }
       ]
     },
     {
       "id": "template",
       "label": "Template",
-      "row": 2,
-      "col": 2,
+      "tag": "Toolkit files",
+      "row": 0,
+      "col": 1,
       "attributes": [
         {
-          "name": "id",
-          "type": "identifier",
+          "name": "path",
+          "type": "path",
           "key": "pk"
         },
         {
-          "name": "skill_id",
-          "type": "identifier",
+          "name": "skill_name",
+          "type": "slug",
           "key": "fk",
-          "references": "skill.id"
+          "references": "skill.name"
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "label": "Script",
+      "tag": "Toolkit files",
+      "row": 1,
+      "col": 1,
+      "attributes": [
+        {
+          "name": "path",
+          "type": "path",
+          "key": "pk"
         },
         {
-          "name": "file",
-          "type": "path"
+          "name": "skill_name",
+          "type": "slug",
+          "key": "fk",
+          "references": "skill.name"
         }
       ]
     }
   ],
   "relationships": [
-    {
-      "id": "script-tool",
-      "from": "script",
-      "to": "tool",
-      "label": "can invoke",
-      "fromCardinality": "many",
-      "toCardinality": "many",
-      "fromOptional": true,
-      "toOptional": true,
-      "identifying": false
-    },
-    {
-      "id": "asset-script",
-      "from": "asset",
-      "to": "script",
-      "label": "rendered by",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "identifying": false,
-      "toOptional": true
-    },
-    {
-      "id": "script-skill",
-      "from": "script",
-      "to": "skill",
-      "label": "bundled with",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "identifying": false
-    },
-    {
-      "id": "reference-skill",
-      "from": "reference",
-      "to": "skill",
-      "label": "belongs to",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "identifying": false
-    },
-    {
-      "id": "template-skill",
-      "from": "template",
-      "to": "skill",
-      "label": "bundled with",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "identifying": false
-    },
-    {
-      "id": "rule-reference",
-      "from": "rule",
-      "to": "reference",
-      "label": "documented in",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "identifying": false
-    },
-    {
-      "id": "rule-script",
-      "from": "rule",
-      "to": "script",
-      "label": "checked by",
-      "fromCardinality": "many",
-      "toCardinality": "one",
-      "fromOptional": true,
-      "toOptional": true,
-      "identifying": false
-    }
+    { "id": "guide-skill", "from": "guide", "to": "skill", "label": "bundled with", "fromCardinality": "many", "toCardinality": "one", "fromOptional": true, "identifying": false },
+    { "id": "template-skill", "from": "template", "to": "skill", "label": "bundled with", "fromCardinality": "many", "toCardinality": "one", "fromOptional": true, "identifying": false },
+    { "id": "script-skill", "from": "script", "to": "skill", "label": "bundled with", "fromCardinality": "many", "toCardinality": "one", "fromOptional": true, "identifying": false }
   ]
 }

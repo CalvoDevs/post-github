@@ -1,0 +1,235 @@
+<!doctype html>
+<!-- Adapted from the pinned stack-diagram template at 7165b892bfabc6541da626d64e2821d6e007f971.
+MIT License
+
+Copyright (c) 2026 caru-ini
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post-GitHub toolchain</title>
+<style>
+
+:root {
+  color-scheme: light;
+  --color-paper:   oklch(98.5% 0.004 250);
+  --color-paper-2: oklch(96.5% 0.005 252);
+  --color-rule:    oklch(93% 0.007 255);    
+  --color-rule-2:  oklch(83% 0.011 255);    
+  --color-muted:   oklch(56% 0.013 255);
+  --color-neutral: oklch(46% 0.015 255);    
+  --color-ink-2:   oklch(34% 0.018 257);
+  --color-ink:     oklch(24% 0.020 258);
+  --color-accent:  oklch(58% 0.20 256);     
+  --color-graphite:oklch(24% 0.018 260);    
+  
+  --color-g1:      oklch(68% 0.15 55);
+  --color-g1-soft: oklch(78% 0.12 55);
+  --color-g1-ink:  oklch(52% 0.14 50);
+  --color-g1-tint: oklch(96.5% 0.015 60 / .5);
+  
+  --color-accent-soft: oklch(58% 0.20 256 / .45);
+  --color-accent-tint: oklch(97% 0.012 256 / .5);
+  
+  --font-display: "Geist", "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --space-xs: 4px; --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --radius-card: 10px; --radius-tile: 12px;
+  
+  --color-veil: oklch(98.5% 0.004 250 / .78);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper:   oklch(18% 0.012 255);
+  --color-paper-2: oklch(22% 0.014 255);
+  --color-rule:    oklch(24% 0.013 255);
+  --color-rule-2:  oklch(38% 0.018 255);
+  --color-muted:   oklch(65% 0.014 255);
+  --color-neutral: oklch(72% 0.012 255);
+  --color-ink-2:   oklch(85% 0.010 255);
+  --color-ink:     oklch(94% 0.008 255);
+  --color-accent:  oklch(70% 0.16 256);
+  --color-graphite:oklch(31% 0.020 260);
+  --color-g1:      oklch(70% 0.14 55);
+  --color-g1-soft: oklch(58% 0.11 55);
+  --color-g1-ink:  oklch(78% 0.12 55);
+  --color-g1-tint: oklch(26% 0.030 60 / .40);
+  --color-accent-soft: oklch(70% 0.16 256 / .5);
+  --color-accent-tint: oklch(28% 0.045 256 / .35);
+  --color-veil: oklch(18% 0.012 255 / .78);
+}
+@font-face { font-family:"Geist"; font-style:normal; font-weight:100 900; font-display:swap;
+  src:url(data:font/woff2;base64,%%FONT_DISPLAY%%) format("woff2"); }
+@font-face { font-family:"JetBrains Mono"; font-style:normal; font-weight:100 800; font-display:swap;
+  src:url(data:font/woff2;base64,%%FONT_JBM%%) format("woff2"); }
+
+.kicker, .node .role, .el, .legend, .foot { letter-spacing: 0.04em; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { overflow-x: clip; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); padding: 24px; }
+.page { width: fit-content; max-width: 100%; margin: 0 auto; }
+
+.head { display:grid; grid-template-columns: 1fr auto; gap: var(--space-lg); align-items:end;
+  padding: 14px 20px; border: 1px solid var(--color-rule-2); border-bottom: 0; background: var(--color-paper-2); }
+.kicker { font-family: var(--font-mono); font-size: 11px;
+  color: var(--color-accent); margin-bottom: var(--space-sm); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 4vw, 30px);
+  letter-spacing: -0.005em; line-height: 1.2; }
+.lede { max-width: 300px; font-size: 12px; line-height: 1.7; color: var(--color-neutral); padding-bottom: 2px; }
+@media (max-width: 680px) { .head { grid-template-columns: 1fr; align-items:start; } .lede { max-width:none; } }
+
+.scroller { overflow-x: auto; border: 1px solid var(--color-rule-2); border-radius: var(--radius-card); }
+
+.canvas { position: relative; width: 720px; height: 388px; background: var(--color-paper);
+  background-image:
+    linear-gradient(var(--color-rule) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-rule) 1px, transparent 1px);
+  background-size: 24px 24px; background-position: -1px -1px; }
+
+.group { position:absolute; border-radius: var(--radius-tile); }
+
+.g-label { position:absolute; top:12px; left:12px; display:flex; align-items:center; gap:6px;
+  font-family: var(--font-display); font-size: 12px; font-weight: 600;
+  color: var(--color-neutral); white-space: nowrap; }
+
+.group.ga { border:1.5px solid var(--color-g1); background: var(--color-g1-tint); }
+.group.gb { border:1.5px solid var(--color-accent-soft); background: var(--color-accent-tint); }
+.group.ga > .g-label { color: var(--color-g1-ink); }
+.group.gb > .g-label { color: var(--color-accent); }
+
+.node { position:absolute; width:132px; text-align:center; }
+.tile { width:60px; height:60px; margin:0 auto; border-radius: var(--radius-tile);
+  background:#fff; border:1px solid var(--color-rule-2); display:grid; place-items:center;
+  box-shadow: 0 1px 2px oklch(24% 0.02 258 / 0.05); transition: border-color .15s cubic-bezier(0.16,1,0.3,1); }
+.node:hover .tile { border-color: var(--color-accent); }
+.tile img { width:34px; height:34px; object-fit:contain; }
+.node .name { font-family: var(--font-display); font-weight:600; font-size:13px; margin-top: var(--space-sm); letter-spacing:0; }
+.node .role { font-family: var(--font-mono); font-size:9.5px; color: var(--color-muted); margin-top:2px; }
+
+.node .name span, .node .role span { background: var(--color-veil); backdrop-filter: blur(1.5px);
+  padding: 0 var(--space-xs); border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+svg.edges { position:absolute; inset:0; width:720px; height:388px; pointer-events:none; }
+.e  { stroke: var(--color-accent); stroke-width:1.6; fill:none; }   
+.n  { stroke: var(--color-neutral); stroke-width:1.4; fill:none; }  
+.el { font-family: var(--font-mono); font-size:10.5px; fill: var(--color-neutral);
+  paint-order: stroke; stroke: var(--color-paper); stroke-width:4px; stroke-linejoin:round; }  
+.el.a { fill: var(--color-accent); }
+
+.legend { display:flex; gap: var(--space-lg); align-items:center; margin: 0; padding: 10px 20px;
+  font-family: var(--font-mono); font-size:10px; color: var(--color-muted); flex-wrap:wrap; }
+.legend .sw { display:inline-block; width:30px; vertical-align:middle; margin-right:6px;
+  border-top:1.6px solid var(--color-accent); }
+.legend .sw.n { border-color: var(--color-neutral); border-top-width:1.4px; }
+
+.foot { margin: 0; padding: 12px 20px; border-top: 1px solid var(--color-rule-2);
+  display:flex; justify-content:space-between; gap: var(--space-md); flex-wrap:wrap;
+  font-family: var(--font-mono); font-size:10px; color: var(--color-muted); }
+.foot a { color: inherit; text-decoration-color: var(--color-rule-2); text-underline-offset: 2px; }
+.foot a:hover { color: var(--color-accent); }
+
+.page { width: 720px; }
+.chrome { display: flex; align-items: center; gap: 6px; padding: 9px 20px; border: 1px solid var(--color-rule-2); border-radius: 10px 10px 0 0; background: var(--color-paper-2); }
+.chrome i { width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent-soft); }
+.chrome span { margin-left: 8px; color: var(--color-neutral); font: 10px var(--font-mono); }
+.scroller { border-radius: 0; border-inline: 0; }
+.legend, .foot { background: var(--color-paper-2); }
+[data-theme="dark"] { --color-paper: #050b1a; --color-paper-2: #0a1428; --color-accent: #68b8fc; --color-veil: #050b1ac7; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>post-github / docs / diagrams</span></div>
+  <header class="head">
+    <div><div class="kicker">CALVODEV / POST-GITHUB</div><h1>README toolchain</h1></div>
+    <p class="lede">Local checks and renderers prepare the files GitHub displays.</p>
+  </header>
+  <div class="scroller">
+  <div class="canvas">
+    <div class="group gb" style="left:20px;top:14px;width:516px;height:180px"><div class="g-label">Toolkit</div></div>
+    <div class="group ga" style="left:20px;top:198px;width:684px;height:179px"><div class="g-label">Checks and image export</div></div>
+    <svg class="edges" viewBox="0 0 720 388" aria-hidden="true">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+          <path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/>
+        </marker>
+      </defs>
+      <path class="n" d="M144 104 H244" marker-end="url(#ar)"/>
+      <text class="el" x="194" y="96" text-anchor="middle">calls</text>
+      <path class="n" d="M312 104 H412" marker-end="url(#ar)"/>
+      <text class="el" x="362" y="96" text-anchor="middle">runs</text>
+      <path class="e" d="M480 104 H580" marker-end="url(#ar)"/>
+      <text class="el a" x="530" y="96" text-anchor="middle">SVGs</text>
+      <path class="e" d="M312 260 H412" marker-end="url(#ar)"/>
+      <text class="el a" x="362" y="252" text-anchor="middle">renders</text>
+      <path class="e" d="M480 260 H580" marker-end="url(#ar)"/>
+      <text class="el a" x="530" y="252" text-anchor="middle">PNGs</text>
+      <path class="e" d="M614 226 V176" marker-end="url(#ar)"/>
+      <text class="el a" x="661" y="205" text-anchor="middle">optimized</text>
+    </svg>
+    <div class="node" style="left:44px;top:74px">
+      <div class="tile"><img src="%%ICON_python%%" alt=""></div>
+      <div class="name"><span>Python</span></div><div class="role"><span>toolkit scripts</span></div>
+    </div>
+    <div class="node" style="left:212px;top:74px">
+      <div class="tile"><img src="%%ICON_nodejs%%" alt=""></div>
+      <div class="name"><span>Node.js</span></div><div class="role"><span>Archify runtime</span></div>
+    </div>
+    <div class="node" style="left:380px;top:74px">
+      <div class="tile"><img src="%%ICON_archify%%" alt=""></div>
+      <div class="name"><span>Archify</span></div><div class="role"><span>diagram SVGs</span></div>
+    </div>
+    <div class="node" style="left:548px;top:74px">
+      <div class="tile"><img src="%%ICON_github%%" alt=""></div>
+      <div class="name"><span>GitHub</span></div><div class="role"><span>README host</span></div>
+    </div>
+    <div class="node" style="left:44px;top:230px">
+      <div class="tile"><img src="%%ICON_checks%%" alt=""></div>
+      <div class="name"><span>Link &amp; Markdown</span></div><div class="role"><span>lychee · markdownlint</span></div>
+    </div>
+    <div class="node" style="left:212px;top:230px">
+      <div class="tile"><img src="%%ICON_stack-diagram%%" alt=""></div>
+      <div class="name"><span>stack-diagram</span></div><div class="role"><span>logo maps</span></div>
+    </div>
+    <div class="node" style="left:380px;top:230px">
+      <div class="tile"><img src="%%ICON_chrome%%" alt=""></div>
+      <div class="name"><span>Chrome headless</span></div><div class="role"><span>image capture</span></div>
+    </div>
+    <div class="node" style="left:548px;top:230px">
+      <div class="tile"><img src="%%ICON_oxipng%%" alt=""></div>
+      <div class="name"><span>oxipng</span></div><div class="role"><span>PNG compression</span></div>
+    </div>
+  </div>
+  </div>
+  <div class="legend">
+    <span><span class="sw"></span>asset flow</span>
+    <span><span class="sw n"></span>tool invocation</span>
+  </div>
+  <footer class="foot">
+    <span>Icons: <a href="https://svgl.app/">svgl</a> / generated</span>
+    <span>Made with <a href="https://github.com/caru-ini/stack-diagram">stack-diagram</a></span>
+  </footer>
+</div>
+</body>
+</html>

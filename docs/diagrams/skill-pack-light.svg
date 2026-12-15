@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg viewBox="0 0 1039 621" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-erd-ui="cards" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" style="--flow-cycle: 3.600s; width: 1039px; height: 621px; min-width: 0px;" width="1039" height="621" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
+<svg viewBox="0 0 669 310" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="standard" data-erd-ui="cards" data-reader-fit="intrinsic-height" data-reader-min-text="7.5" style="--flow-cycle: 3.600s; width: 669px; height: 310px; min-width: 0px;" width="669" height="310" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -469,58 +469,14 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.333% { opacity: var(--flow-peak, 0.9); }
-  11.667% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.111%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-2 { 
-  0%, 3.5% { opacity: 0; }
-  11.667% { opacity: var(--flow-peak, 0.3); }
-  36.667%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-3 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.421% { opacity: var(--flow-peak, 0.9); }
-  12.103% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.548%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-3 { 
-  0%, 3.631% { opacity: 0; }
-  12.103% { opacity: var(--flow-peak, 0.3); }
-  37.103%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-4 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
   2.639% { opacity: var(--flow-peak, 0.9); }
   13.194% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
   17.639%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
-@keyframes archify-relay-wake-4 { 
+@keyframes archify-relay-wake-2 {
   0%, 3.958% { opacity: 0; }
   13.194% { opacity: var(--flow-peak, 0.3); }
   38.194%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-5 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.333% { opacity: var(--flow-peak, 0.9); }
-  11.667% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.111%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-5 { 
-  0%, 3.5% { opacity: 0; }
-  11.667% { opacity: var(--flow-peak, 0.3); }
-  36.667%, 100% { stroke-dashoffset: 0px; opacity: 0; }
-}
-@keyframes archify-relay-comet-6 { 
-  0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
-  2.421% { opacity: var(--flow-peak, 0.9); }
-  12.103% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  16.548%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
-}
-@keyframes archify-relay-wake-6 { 
-  0%, 3.631% { opacity: 0; }
-  12.103% { opacity: var(--flow-peak, 0.3); }
-  37.103%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-node-0 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
@@ -542,27 +498,9 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 }
 @keyframes archify-relay-node-3 { 
   0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  12.103% { filter: var(--ambient-node-base-filter, none); }
-  15.437%, 23.77% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  45.437% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-4 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  13.194% { filter: var(--ambient-node-base-filter, none); }
-  16.528%, 24.861% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  46.528% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-5 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
   11.667% { filter: var(--ambient-node-base-filter, none); }
   15%, 23.333% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
   45% { filter: var(--ambient-node-base-filter, none); }
-}
-@keyframes archify-relay-node-6 { 
-  0%, 100% { filter: var(--ambient-node-base-filter, none); }
-  26.548% { filter: var(--ambient-node-base-filter, none); }
-  29.881%, 38.214% { filter: var(--ambient-node-base-filter,) drop-shadow(0 0 10px var(--arrow-emphasis)); }
-  59.881% { filter: var(--ambient-node-base-filter, none); }
 }
 svg[data-erd-ui="cards"] .er-hue-database { --er-hue: var(--database-stroke); --er-wash: var(--database-fill); }
 svg[data-erd-ui="cards"] .er-hue-frontend { --er-hue: var(--frontend-stroke); --er-wash: var(--frontend-fill); }
@@ -610,7 +548,7 @@ svg[data-erd-ui="cards"]:has([data-legend-semantic-kind="many"]:is(:hover, :focu
 svg[data-erd-ui="cards"]:has([data-legend-semantic-kind="optional"]:is(:hover, :focus-within)) [data-er-ends]:not([data-er-ends~="optional"]) { opacity: 0.12; }
 svg[data-erd-ui="cards"]:has([data-legend-semantic-kind="optional"]:is(:hover, :focus-within)) marker[id*="-optional"] { stroke: var(--database-stroke) !important; stroke-width: 2.25; }
 :root, svg { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; --er-hue: ; --er-wash: ; }
-</style><rect x="0" y="0" width="1039" height="621" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="669" height="310" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -976,8 +914,8 @@ The Atlas 3D view includes the unmodified minified build of
 License. It is embedded in the analysis page and runs only when Atlas 3D is
 opened. The complete license is preserved in
 `modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata>
-        <title id="archify-diagram-title">How the skill pack is organized</title>
-        <desc id="archify-diagram-description">Conceptual model of the files in this repository. There is no database.</desc>
+        <title id="archify-diagram-title">What a skill bundles</title>
+        <desc id="archify-diagram-description">Conceptual file model · no database</desc>
         <!-- Definitions -->
         <defs>
           <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -999,20 +937,10 @@ opened. The complete license is preserved in
           <marker id="er-one-end" markerWidth="24" markerHeight="18" refX="22" refY="8" orient="auto" markerUnits="userSpaceOnUse" class="a-default" style="stroke: var(--text-muted)" stroke-width="1.75">
             <path d="M 17 1 L 17 15"/>
           </marker>
-          <marker id="er-one-optional-end" markerWidth="24" markerHeight="18" refX="22" refY="8" orient="auto" markerUnits="userSpaceOnUse" class="a-default" style="stroke: var(--text-muted)" stroke-width="1.75">
-            <path d="M 17 1 L 17 15"/>
-            <circle cx="3.5" cy="8" r="2.6" class="c-mask"/>
-            <circle cx="3.5" cy="8" r="2.6"/>
-          </marker>
           <marker id="er-many-optional-start" markerWidth="24" markerHeight="18" refX="0" refY="8" orient="auto" markerUnits="userSpaceOnUse" class="a-default" style="stroke: var(--text-muted)" stroke-width="1.75">
             <path d="M 14 8 L 0 1 M 14 8 L 0 8 M 14 8 L 0 15"/>
             <circle cx="18.5" cy="8" r="2.6" class="c-mask"/>
             <circle cx="18.5" cy="8" r="2.6"/>
-          </marker>
-          <marker id="er-many-optional-end" markerWidth="24" markerHeight="18" refX="22" refY="8" orient="auto" markerUnits="userSpaceOnUse" class="a-default" style="stroke: var(--text-muted)" stroke-width="1.75">
-            <path d="M 8 8 L 22 1 M 8 8 L 22 8 M 8 8 L 22 15"/>
-            <circle cx="3.5" cy="8" r="2.6" class="c-mask"/>
-            <circle cx="3.5" cy="8" r="2.6"/>
           </marker>
         </defs>
         <style>
@@ -1068,290 +996,155 @@ opened. The complete license is preserved in
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Domain bands (behind the routes so a channel is never washed out) -->
-
+        <g data-domain-band="Skill docs" class="er-hue-database">
+          <rect x="20" y="22" width="264" height="238" rx="12" class="c-lane er-band" stroke-width="1"/>
+          <rect x="28" y="15" width="76" height="15" rx="7.5" class="c-mask"/>
+          <rect x="28" y="15" width="76" height="15" rx="7.5" class="er-band-pill"/>
+          <text data-domain-label="" x="35" y="25.6" class="t-muted er-band-label" font-size="9" font-weight="700">Skill docs</text>
+        </g>
+        <g data-domain-band="Toolkit files" class="er-hue-frontend">
+          <rect x="393" y="22" width="264" height="238" rx="12" class="c-lane er-band" stroke-width="1"/>
+          <rect x="401" y="15" width="95" height="15" rx="7.5" class="c-mask"/>
+          <rect x="401" y="15" width="95" height="15" rx="7.5" class="er-band-pill"/>
+          <text data-domain-label="" x="408" y="25.6" class="t-muted er-band-label" font-size="9" font-weight="700">Toolkit files</text>
+        </g>
 
         <!-- Bundled relationship trunks (under the branches: a bus runs close
              to the shared side, so a cardinality glyph that reaches further out
              has to stay readable over it, and the ring's mask has to be able to
              punch through) -->
-
+        <path data-er-trunk="" data-composition-points="288,90;288,214" d="M 288 90 L 288 214" class="a-dashed" stroke-width="1.5"/>
 
         <!-- Relationship paths (before entities for correct z-order) -->
-        <path data-edge-from="script" data-edge-to="tool" data-edge-label="can invoke" data-edge-key="0" data-edge-id="script-tool" data-er-ends="many optional" data-composition-points="522,220;522,138" d="M 522 220 L 522 138" class="a-dashed" data-animate="edge" style="--step: 0;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-many-optional-end)"/>
-        <path data-edge-from="asset" data-edge-to="script" data-edge-label="rendered by" data-edge-key="1" data-edge-id="asset-script" data-er-ends="many one optional" data-composition-points="775,278.5;642,278.5" d="M 775 278.5 L 642 278.5" class="a-dashed" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-optional-end)"/>
-        <path data-edge-from="script" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="2" data-edge-id="script-skill" data-er-ends="many one optional" data-composition-points="522,337;522,446" d="M 522 337 L 522 446" class="a-dashed" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
-        <path data-edge-from="reference" data-edge-to="skill" data-edge-label="belongs to" data-edge-key="3" data-edge-id="reference-skill" data-er-ends="many one optional" data-composition-points="280,504.5;402,504.5" d="M 280 504.5 L 402 504.5" class="a-dashed" data-animate="edge" style="--step: 3;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
-        <path data-edge-from="template" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="4" data-edge-id="template-skill" data-er-ends="many one optional" data-composition-points="775,504.5;642,504.5" d="M 775 504.5 L 642 504.5" class="a-dashed" data-animate="edge" style="--step: 4;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
-        <path data-edge-from="rule" data-edge-to="reference" data-edge-label="documented in" data-edge-key="5" data-edge-id="rule-reference" data-er-ends="many one optional" data-composition-points="160,364;160,446" d="M 160 364 L 160 446" class="a-dashed" data-animate="edge" style="--step: 5;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
-        <path data-edge-from="rule" data-edge-to="script" data-edge-label="checked by" data-edge-key="6" data-edge-id="rule-script" data-er-ends="many one optional" data-composition-points="280,292;402,292" d="M 280 292 L 402 292" class="a-dashed" data-animate="edge" style="--step: 6;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-optional-end)"/>
+        <path data-edge-from="guide" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="0" data-edge-id="guide-skill" data-er-ends="many one optional" data-composition-points="152,176;152,116" d="M 152 176 L 152 116" class="a-dashed" data-animate="edge" style="--step: 0;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
+        <path data-edge-from="template" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="1" data-edge-id="template-skill" data-er-ends="many one optional" data-composition-points="405,66;272,66" d="M 405 66 L 272 66" class="a-dashed" data-animate="edge" style="--step: 1;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
+        <path data-edge-from="script" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="2" data-edge-id="script-skill" data-er-ends="many one optional" data-composition-points="405,214;288,214;288,90;272,90" d="M 405 214 L 288 214 M 288 90 L 272 90" class="a-dashed" data-animate="edge" style="--step: 2;" stroke-width="1.5" marker-start="url(#er-many-optional-start)" marker-end="url(#er-one-end)"/>
 
         <!-- Entities -->
-        <g id="node-tool" data-node-id="tool" data-node-label="Tool" tabindex="0" role="button" aria-label="Focus Tool, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Tool · Entity</title>
-          <rect x="402" y="48" width="240" height="90" rx="8" class="c-mask"/>
-          <rect x="402" y="48" width="240" height="90" rx="8" class="c-database er-table" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-6;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 410 48 H 634 A 8 8 0 0 1 642 56 V 78 H 402 V 56 A 8 8 0 0 1 410 48 Z"/>
-          <path class="er-table-cap" d="M 414 49.4 H 630" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(410 55) scale(0.875)">
+        <g id="node-skill" data-node-id="skill" data-node-label="Skill" tabindex="0" role="button" aria-label="Focus Skill, Entity" aria-pressed="false" data-node-kind="database" data-node-tag="Skill docs" data-node-context="Entity" class="er-hue-database">
+          <title>Skill · Entity · Skill docs</title>
+          <rect x="32" y="40" width="240" height="76" rx="8" class="c-mask"/>
+          <rect x="32" y="40" width="240" height="76" rx="8" class="c-database er-table" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-3;" stroke-width="1.2"/>
+          <path class="er-table-header" d="M 40 40 H 264 A 8 8 0 0 1 272 48 V 70 H 32 V 48 A 8 8 0 0 1 40 40 Z"/>
+          <path class="er-table-cap" d="M 44 41.4 H 260" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(40 47) scale(0.875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="522" y="67" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Tool</text>
-          <line x1="402" y1="78" x2="642" y2="78" class="c-grid er-header-rule" stroke-width="1"/>
+          <text data-node-label="" x="152" y="59" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Skill</text>
+          <line x1="32" y1="70" x2="272" y2="70" class="c-grid er-header-rule" stroke-width="1"/>
           <g data-er-row="0">
-            <line x1="402" y1="78" x2="642" y2="78" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <line x1="32" y1="70" x2="272" y2="70" class="c-grid er-row-rule" stroke-width="0.5"/>
 
-            <rect x="412" y="90" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="423" y="100" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="444" y="100" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="630" y="100" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
+            <rect x="42" y="75" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="53" y="85" class="t-database" font-size="9" font-weight="600">PK</text>
+            <text x="74" y="85" class="t-primary er-name-pk" font-size="11">name</text>
+            <text x="260" y="85" class="er-type" font-size="10.5" text-anchor="end">slug</text>
           </g>
           <g data-er-row="1">
-            <line x1="402" y1="105" x2="642" y2="105" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="406" y="106" width="232" height="25" rx="4" class="er-zebra"/>
+            <line x1="32" y1="90" x2="272" y2="90" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <rect x="36" y="91" width="232" height="18" rx="4" class="er-zebra"/>
 
-            <text x="444" y="127" class="t-primary" font-size="11">command</text>
-            <text x="630" y="127" class="er-type" font-size="10.5" text-anchor="end">text</text>
+            <text x="74" y="105" class="t-primary" font-size="11">instructions</text>
+            <text x="260" y="105" class="er-type" font-size="10.5" text-anchor="end">SKILL.md</text>
           </g>
         </g>
 
-        <g id="node-rule" data-node-id="rule" data-node-label="Rule" tabindex="0" role="button" aria-label="Focus Rule, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Rule · Entity</title>
-          <rect x="40" y="220" width="240" height="144" rx="8" class="c-mask"/>
-          <rect x="40" y="220" width="240" height="144" rx="8" class="c-database er-table" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-2;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 48 220 H 272 A 8 8 0 0 1 280 228 V 250 H 40 V 228 A 8 8 0 0 1 48 220 Z"/>
-          <path class="er-table-cap" d="M 52 221.4 H 268" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(48 227) scale(0.875)">
+        <g id="node-guide" data-node-id="guide" data-node-label="Guide" tabindex="0" role="button" aria-label="Focus Guide, Entity" aria-pressed="false" data-node-kind="database" data-node-tag="Skill docs" data-node-context="Entity" class="er-hue-database">
+          <title>Guide · Entity · Skill docs</title>
+          <rect x="32" y="176" width="240" height="76" rx="8" class="c-mask"/>
+          <rect x="32" y="176" width="240" height="76" rx="8" class="c-database er-table" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-0;" stroke-width="1.2"/>
+          <path class="er-table-header" d="M 40 176 H 264 A 8 8 0 0 1 272 184 V 206 H 32 V 184 A 8 8 0 0 1 40 176 Z"/>
+          <path class="er-table-cap" d="M 44 177.4 H 260" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(40 183) scale(0.875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="160" y="239" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Rule</text>
-          <line x1="40" y1="250" x2="280" y2="250" class="c-grid er-header-rule" stroke-width="1"/>
+          <text data-node-label="" x="152" y="195" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Guide</text>
+          <line x1="32" y1="206" x2="272" y2="206" class="c-grid er-header-rule" stroke-width="1"/>
           <g data-er-row="0">
-            <line x1="40" y1="250" x2="280" y2="250" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <line x1="32" y1="206" x2="272" y2="206" class="c-grid er-row-rule" stroke-width="0.5"/>
 
-            <rect x="50" y="262" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="61" y="272" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="82" y="272" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="268" y="272" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
+            <rect x="42" y="211" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="53" y="221" class="t-database" font-size="9" font-weight="600">PK</text>
+            <text x="74" y="221" class="t-primary er-name-pk" font-size="11">path</text>
+            <text x="260" y="221" class="er-type" font-size="10.5" text-anchor="end">path</text>
           </g>
           <g data-er-row="1">
-            <line x1="40" y1="277" x2="280" y2="277" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="44" y="278" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="50" y="289" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="61" y="299" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="82" y="299" class="t-primary" font-size="11">reference_id</text>
-            <text x="268" y="299" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="2">
-            <line x1="40" y1="304" x2="280" y2="304" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-
-            <text x="82" y="326" class="t-primary" font-size="11">rule_id</text>
-            <text x="268" y="326" class="er-type" font-size="10.5" text-anchor="end">text</text>
-          </g>
-          <g data-er-row="3">
-            <line x1="40" y1="331" x2="280" y2="331" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="44" y="332" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="50" y="343" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="61" y="353" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="82" y="353" class="t-primary" font-size="11">script_id</text>
-            <text x="268" y="353" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
+            <line x1="32" y1="226" x2="272" y2="226" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <rect x="36" y="227" width="232" height="18" rx="4" class="er-zebra"/>
+            <rect x="42" y="231" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="53" y="241" class="t-messagebus" font-size="9" font-weight="600">FK</text>
+            <text x="74" y="241" class="t-primary" font-size="11">skill_name</text>
+            <text x="260" y="241" class="er-type" font-size="10.5" text-anchor="end">slug</text>
           </g>
         </g>
 
-        <g id="node-script" data-node-id="script" data-node-label="Script" tabindex="0" role="button" aria-label="Focus Script, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Script · Entity</title>
-          <rect x="402" y="220" width="240" height="117" rx="8" class="c-mask"/>
-          <rect x="402" y="220" width="240" height="117" rx="8" class="c-database er-table" data-animate="node" style="--step: 0; --flow-node-name: archify-relay-node-3;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 410 220 H 634 A 8 8 0 0 1 642 228 V 250 H 402 V 228 A 8 8 0 0 1 410 220 Z"/>
-          <path class="er-table-cap" d="M 414 221.4 H 630" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(410 227) scale(0.875)">
+        <g id="node-template" data-node-id="template" data-node-label="Template" tabindex="0" role="button" aria-label="Focus Template, Entity" aria-pressed="false" data-node-kind="database" data-node-tag="Toolkit files" data-node-context="Entity" class="er-hue-frontend">
+          <title>Template · Entity · Toolkit files</title>
+          <rect x="405" y="40" width="240" height="76" rx="8" class="c-mask"/>
+          <rect x="405" y="40" width="240" height="76" rx="8" class="c-database er-table" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.2"/>
+          <path class="er-table-header" d="M 413 40 H 637 A 8 8 0 0 1 645 48 V 70 H 405 V 48 A 8 8 0 0 1 413 40 Z"/>
+          <path class="er-table-cap" d="M 417 41.4 H 633" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(413 47) scale(0.875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="522" y="239" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Script</text>
-          <line x1="402" y1="250" x2="642" y2="250" class="c-grid er-header-rule" stroke-width="1"/>
+          <text data-node-label="" x="525" y="59" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Template</text>
+          <line x1="405" y1="70" x2="645" y2="70" class="c-grid er-header-rule" stroke-width="1"/>
           <g data-er-row="0">
-            <line x1="402" y1="250" x2="642" y2="250" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <line x1="405" y1="70" x2="645" y2="70" class="c-grid er-row-rule" stroke-width="0.5"/>
 
-            <rect x="412" y="262" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="423" y="272" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="444" y="272" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="630" y="272" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
+            <rect x="415" y="75" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="426" y="85" class="t-database" font-size="9" font-weight="600">PK</text>
+            <text x="447" y="85" class="t-primary er-name-pk" font-size="11">path</text>
+            <text x="633" y="85" class="er-type" font-size="10.5" text-anchor="end">path</text>
           </g>
           <g data-er-row="1">
-            <line x1="402" y1="277" x2="642" y2="277" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="406" y="278" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="412" y="289" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="423" y="299" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="444" y="299" class="t-primary" font-size="11">skill_id</text>
-            <text x="630" y="299" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="2">
-            <line x1="402" y1="304" x2="642" y2="304" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-
-            <text x="444" y="326" class="t-primary" font-size="11">file</text>
-            <text x="630" y="326" class="er-type" font-size="10.5" text-anchor="end">path</text>
+            <line x1="405" y1="90" x2="645" y2="90" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <rect x="409" y="91" width="232" height="18" rx="4" class="er-zebra"/>
+            <rect x="415" y="95" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="426" y="105" class="t-messagebus" font-size="9" font-weight="600">FK</text>
+            <text x="447" y="105" class="t-primary" font-size="11">skill_name</text>
+            <text x="633" y="105" class="er-type" font-size="10.5" text-anchor="end">slug</text>
           </g>
         </g>
 
-        <g id="node-asset" data-node-id="asset" data-node-label="Asset" tabindex="0" role="button" aria-label="Focus Asset, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Asset · Entity</title>
-          <rect x="775" y="220" width="240" height="117" rx="8" class="c-mask"/>
-          <rect x="775" y="220" width="240" height="117" rx="8" class="c-database er-table" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-0;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 783 220 H 1007 A 8 8 0 0 1 1015 228 V 250 H 775 V 228 A 8 8 0 0 1 783 220 Z"/>
-          <path class="er-table-cap" d="M 787 221.4 H 1003" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(783 227) scale(0.875)">
+        <g id="node-script" data-node-id="script" data-node-label="Script" tabindex="0" role="button" aria-label="Focus Script, Entity" aria-pressed="false" data-node-kind="database" data-node-tag="Toolkit files" data-node-context="Entity" class="er-hue-frontend">
+          <title>Script · Entity · Toolkit files</title>
+          <rect x="405" y="176" width="240" height="76" rx="8" class="c-mask"/>
+          <rect x="405" y="176" width="240" height="76" rx="8" class="c-database er-table" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.2"/>
+          <path class="er-table-header" d="M 413 176 H 637 A 8 8 0 0 1 645 184 V 206 H 405 V 184 A 8 8 0 0 1 413 176 Z"/>
+          <path class="er-table-cap" d="M 417 177.4 H 633" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(413 183) scale(0.875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" x="895" y="239" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Asset</text>
-          <line x1="775" y1="250" x2="1015" y2="250" class="c-grid er-header-rule" stroke-width="1"/>
+          <text data-node-label="" x="525" y="195" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Script</text>
+          <line x1="405" y1="206" x2="645" y2="206" class="c-grid er-header-rule" stroke-width="1"/>
           <g data-er-row="0">
-            <line x1="775" y1="250" x2="1015" y2="250" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <line x1="405" y1="206" x2="645" y2="206" class="c-grid er-row-rule" stroke-width="0.5"/>
 
-            <rect x="785" y="262" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="796" y="272" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="817" y="272" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="1003" y="272" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
+            <rect x="415" y="211" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="426" y="221" class="t-database" font-size="9" font-weight="600">PK</text>
+            <text x="447" y="221" class="t-primary er-name-pk" font-size="11">path</text>
+            <text x="633" y="221" class="er-type" font-size="10.5" text-anchor="end">path</text>
           </g>
           <g data-er-row="1">
-            <line x1="775" y1="277" x2="1015" y2="277" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="779" y="278" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="785" y="289" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="796" y="299" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="817" y="299" class="t-primary" font-size="11">script_id</text>
-            <text x="1003" y="299" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="2">
-            <line x1="775" y1="304" x2="1015" y2="304" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-
-            <text x="817" y="326" class="t-primary" font-size="11">file</text>
-            <text x="1003" y="326" class="er-type" font-size="10.5" text-anchor="end">path</text>
-          </g>
-        </g>
-
-        <g id="node-reference" data-node-id="reference" data-node-label="Reference" tabindex="0" role="button" aria-label="Focus Reference, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Reference · Entity</title>
-          <rect x="40" y="446" width="240" height="117" rx="8" class="c-mask"/>
-          <rect x="40" y="446" width="240" height="117" rx="8" class="c-database er-table" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-5;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 48 446 H 272 A 8 8 0 0 1 280 454 V 476 H 40 V 454 A 8 8 0 0 1 48 446 Z"/>
-          <path class="er-table-cap" d="M 52 447.4 H 268" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(48 453) scale(0.875)">
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="160" y="465" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Reference</text>
-          <line x1="40" y1="476" x2="280" y2="476" class="c-grid er-header-rule" stroke-width="1"/>
-          <g data-er-row="0">
-            <line x1="40" y1="476" x2="280" y2="476" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-            <rect x="50" y="488" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="61" y="498" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="82" y="498" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="268" y="498" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="1">
-            <line x1="40" y1="503" x2="280" y2="503" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="44" y="504" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="50" y="515" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="61" y="525" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="82" y="525" class="t-primary" font-size="11">skill_id</text>
-            <text x="268" y="525" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="2">
-            <line x1="40" y1="530" x2="280" y2="530" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-
-            <text x="82" y="552" class="t-primary" font-size="11">file</text>
-            <text x="268" y="552" class="er-type" font-size="10.5" text-anchor="end">path</text>
-          </g>
-        </g>
-
-        <g id="node-skill" data-node-id="skill" data-node-label="Skill" tabindex="0" role="button" aria-label="Focus Skill, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Skill · Entity</title>
-          <rect x="402" y="446" width="240" height="90" rx="8" class="c-mask"/>
-          <rect x="402" y="446" width="240" height="90" rx="8" class="c-database er-table" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-4;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 410 446 H 634 A 8 8 0 0 1 642 454 V 476 H 402 V 454 A 8 8 0 0 1 410 446 Z"/>
-          <path class="er-table-cap" d="M 414 447.4 H 630" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(410 453) scale(0.875)">
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="522" y="465" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Skill</text>
-          <line x1="402" y1="476" x2="642" y2="476" class="c-grid er-header-rule" stroke-width="1"/>
-          <g data-er-row="0">
-            <line x1="402" y1="476" x2="642" y2="476" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-            <rect x="412" y="488" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="423" y="498" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="444" y="498" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="630" y="498" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="1">
-            <line x1="402" y1="503" x2="642" y2="503" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="406" y="504" width="232" height="25" rx="4" class="er-zebra"/>
-
-            <text x="444" y="525" class="t-primary" font-size="11">name</text>
-            <text x="630" y="525" class="er-type" font-size="10.5" text-anchor="end">text</text>
-          </g>
-        </g>
-
-        <g id="node-template" data-node-id="template" data-node-label="Template" tabindex="0" role="button" aria-label="Focus Template, Entity" aria-pressed="false" data-node-kind="database" data-node-context="Entity" class="er-hue-database">
-          <title>Template · Entity</title>
-          <rect x="775" y="446" width="240" height="117" rx="8" class="c-mask"/>
-          <rect x="775" y="446" width="240" height="117" rx="8" class="c-database er-table" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-1;" stroke-width="1.2"/>
-          <path class="er-table-header" d="M 783 446 H 1007 A 8 8 0 0 1 1015 454 V 476 H 775 V 454 A 8 8 0 0 1 783 446 Z"/>
-          <path class="er-table-cap" d="M 787 447.4 H 1003" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(783 453) scale(0.875)">
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" x="895" y="465" class="t-primary er-title" font-size="13" font-weight="700" text-anchor="middle">Template</text>
-          <line x1="775" y1="476" x2="1015" y2="476" class="c-grid er-header-rule" stroke-width="1"/>
-          <g data-er-row="0">
-            <line x1="775" y1="476" x2="1015" y2="476" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-            <rect x="785" y="488" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="pk"/><text x="796" y="498" class="t-database" font-size="9" font-weight="600">PK</text>
-            <text x="817" y="498" class="t-primary er-name-pk" font-size="11">id</text>
-            <text x="1003" y="498" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="1">
-            <line x1="775" y1="503" x2="1015" y2="503" class="c-grid er-row-rule" stroke-width="0.5"/>
-            <rect x="779" y="504" width="232" height="25" rx="4" class="er-zebra"/>
-            <rect x="785" y="515" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="796" y="525" class="t-messagebus" font-size="9" font-weight="600">FK</text>
-            <text x="817" y="525" class="t-primary" font-size="11">skill_id</text>
-            <text x="1003" y="525" class="er-type" font-size="10.5" text-anchor="end">identifier</text>
-          </g>
-          <g data-er-row="2">
-            <line x1="775" y1="530" x2="1015" y2="530" class="c-grid er-row-rule" stroke-width="0.5"/>
-
-
-            <text x="817" y="552" class="t-primary" font-size="11">file</text>
-            <text x="1003" y="552" class="er-type" font-size="10.5" text-anchor="end">path</text>
+            <line x1="405" y1="226" x2="645" y2="226" class="c-grid er-row-rule" stroke-width="0.5"/>
+            <rect x="409" y="227" width="232" height="18" rx="4" class="er-zebra"/>
+            <rect x="415" y="231" width="22" height="13" rx="3" class="er-key-badge" data-er-badge="fk"/><text x="426" y="241" class="t-messagebus" font-size="9" font-weight="600">FK</text>
+            <text x="447" y="241" class="t-primary" font-size="11">skill_name</text>
+            <text x="633" y="241" class="er-type" font-size="10.5" text-anchor="end">slug</text>
           </g>
         </g>
 
         <!-- Relationship labels -->
-        <g data-edge-from="script" data-edge-to="tool" data-edge-label="can invoke" data-edge-key="0" data-edge-id="script-tool" data-er-ends="many optional">
-          <rect x="450.20000000000005" y="172" width="65.8" height="14" rx="3" class="c-mask"/>
-          <text x="483.1" y="182" class="t-muted" font-size="9" text-anchor="middle">can invoke</text>
+        <g data-edge-from="guide" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="0" data-edge-id="guide-skill" data-er-ends="many one optional">
+          <rect x="61.04000000000001" y="139" width="76.96" height="14" rx="3" class="c-mask"/>
+          <text x="99.52000000000001" y="149" class="t-muted" font-size="9" text-anchor="middle">bundled with</text>
         </g>
-        <g data-edge-from="asset" data-edge-to="script" data-edge-label="rendered by" data-edge-key="1" data-edge-id="asset-script" data-er-ends="many one optional">
-          <rect x="672.81" y="258.5" width="71.38" height="14" rx="3" class="c-mask"/>
-          <text x="708.5" y="268.5" class="t-muted" font-size="9" text-anchor="middle">rendered by</text>
+        <g data-edge-from="template" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="1" data-edge-id="template-skill" data-er-ends="many one optional">
+          <rect x="300.02" y="46" width="76.96" height="14" rx="3" class="c-mask"/>
+          <text x="338.5" y="56" class="t-muted" font-size="9" text-anchor="middle">bundled with</text>
         </g>
         <g data-edge-from="script" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="2" data-edge-id="script-skill" data-er-ends="many one optional">
-          <rect x="439.03999999999996" y="384.5" width="76.96" height="14" rx="3" class="c-mask"/>
-          <text x="477.52" y="394.5" class="t-muted" font-size="9" text-anchor="middle">bundled with</text>
-        </g>
-        <g data-edge-from="reference" data-edge-to="skill" data-edge-label="belongs to" data-edge-key="3" data-edge-id="reference-skill" data-er-ends="many one optional">
-          <rect x="308.1" y="484.5" width="65.8" height="14" rx="3" class="c-mask"/>
-          <text x="341" y="494.5" class="t-muted" font-size="9" text-anchor="middle">belongs to</text>
-        </g>
-        <g data-edge-from="template" data-edge-to="skill" data-edge-label="bundled with" data-edge-key="4" data-edge-id="template-skill" data-er-ends="many one optional">
-          <rect x="670.02" y="484.5" width="76.96" height="14" rx="3" class="c-mask"/>
-          <text x="708.5" y="494.5" class="t-muted" font-size="9" text-anchor="middle">bundled with</text>
-        </g>
-        <g data-edge-from="rule" data-edge-to="reference" data-edge-label="documented in" data-edge-key="5" data-edge-id="rule-reference" data-er-ends="many one optional">
-          <rect x="71.45999999999998" y="398" width="82.54" height="14" rx="3" class="c-mask"/>
-          <text x="112.72999999999999" y="408" class="t-muted" font-size="9" text-anchor="middle">documented in</text>
-        </g>
-        <g data-edge-from="rule" data-edge-to="script" data-edge-label="checked by" data-edge-key="6" data-edge-id="rule-script" data-er-ends="many one optional">
-          <rect x="308.1" y="272" width="65.8" height="14" rx="3" class="c-mask"/>
-          <text x="341" y="282" class="t-muted" font-size="9" text-anchor="middle">checked by</text>
+          <rect x="308.02" y="186" width="76.96" height="14" rx="3" class="c-mask"/>
+          <text x="346.5" y="196" class="t-muted" font-size="9" text-anchor="middle">bundled with</text>
         </g>
 
         <!-- Legend -->

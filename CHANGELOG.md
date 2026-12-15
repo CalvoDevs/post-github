@@ -5,6 +5,8 @@
 - Added `github-post-stack` for compact logo maps with light and dark PNGs and generated SVG monograms for missing icons. The installer fetches the pinned stack-diagram subtree unless `SKIP_STACK_DIAGRAM=1`; the uninstaller removes owned, unmodified checkouts.
 - Limited README Archify embeds to one small, colorful figure per diagram kind, with budget warnings on export.
 - Added a README structure blueprint, asset-source catalog, incremental audit mode and capability preflight. Requests such as "sube esto a GitHub" start the checks; publishing still needs explicit approval.
+- Added badge and card guidance for Badges4-README.md-Profile, md-badges, shieldcn and lowlighter/metrics.
+- Switched the illustrated README register to CalvoDev and refreshed this repository's cover, community links and diagrams. The GitHub account remains `RamonsDka`.
 
 ## 0.1.0 - 2026-11-28
 
