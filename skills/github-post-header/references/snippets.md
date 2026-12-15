@@ -1,6 +1,6 @@
 # Header snippets
 
-Choose a skeleton in the `github-post` toolkit before mixing these blocks. Sources: [SoundCraft](https://github.com/storytold/soundcraft), [Agent-Youtube](https://github.com/RamonsDka/agent-youtube), the [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), and [GitHub alert syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts). Keep the observed header order in [headers.md](headers.md); replace example paths, truth claims and brand marks before use.
+Choose a skeleton in the `github-post` toolkit before mixing these blocks. Sources: [SoundCraft](https://github.com/storytold/soundcraft), [Agent-Youtube](https://github.com/RamonsDka/agent-youtube), the [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), and [GitHub alert syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts). Follow the current header order in [headers.md](headers.md); replace example paths, truth claims and brand marks before use.
 
 ## Brand, icon and title
 
@@ -20,19 +20,20 @@ The English hybrid's brand precedes its app icon and literal tagline. Use the li
 <p align="center"><b>Draft and check your YouTube content before you publish.</b></p>
 ```
 
-## Link row, hero and centered index
+## Cover, link row and centered index
 
-The link row can jump to a guide or an external project. The index should still cover each README H2. These four index entries are examples, not the complete Agent-Youtube index.
+The cover goes before the badge and link rows. The link row can jump to a guide or an external project. The index should still cover each README H2. These four index entries are examples, not the complete Agent-Youtube index.
 
 ```html
-<p align="center">
-  <a href="#getting-started"><b>Install</b></a> ·
-  <a href="docs/methodology.md">Methodology</a>
-</p>
 <p align="center">
   <img src="docs/assets/cover.png" width="100%" alt="Drafting pipeline: revised hook 67 (WORKABLE), title lint 98 out of 100, and no publication">
   <br>
   <sub>The drafting demo, illustrated with its recorded hook and title scores. No authenticated channel operations were tested.</sub>
+</p>
+<!-- Badge rows go here. -->
+<p align="center">
+  <a href="#getting-started"><b>Install</b></a> ·
+  <a href="docs/methodology.md">Methodology</a>
 </p>
 <p align="center">
   <a href="#what-it-does">What it does</a> ·

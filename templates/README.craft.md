@@ -18,10 +18,16 @@
 <p align="center">{{SUBTITLE_WITH_SCOPE_AND_ATTRIBUTION}}</p>
 
 <p align="center">
+  <img src="docs/images/hero.png" width="100%" alt="{{LITERAL_COVER_DESCRIPTION}}">
+  <br>
+  <sub>{{COVER_PROVENANCE}}</sub>
+</p>
+
+<p align="center">
   <img alt="Language: {{LANGUAGE}}" src="https://img.shields.io/badge/language-{{LANGUAGE_BADGE_VALUE}}-b7410e?style=flat-square">
   <img alt="Toolkit: {{TOOLKIT}}" src="https://img.shields.io/badge/toolkit-{{TOOLKIT_BADGE_VALUE}}-14a9c4?style=flat-square">
   <img alt="Platforms: {{PLATFORMS}}" src="https://img.shields.io/badge/platforms-{{PLATFORMS_BADGE_VALUE}}-0b7385?style=flat-square">
-  <a href="#license-and-credits"><img alt="License: {{LICENSE}}" src="https://img.shields.io/badge/license-{{LICENSE_BADGE_VALUE}}-blue?style=flat-square"></a>
+  <a href="#license"><img alt="License: {{LICENSE}}" src="https://img.shields.io/badge/license-{{LICENSE_BADGE_VALUE}}-blue?style=flat-square"></a>
   <img alt="Status: {{STATUS}}" src="https://img.shields.io/badge/status-{{STATUS_BADGE_VALUE}}-orange?style=flat-square">
   <br>
   <a href="{{SCAN_REPORT_URL}}"><img alt="{{SCAN_STATUS}}" src="https://img.shields.io/badge/scan-{{SCAN_BADGE_VALUE}}-4b9fd5?style=flat-square"></a>
@@ -38,31 +44,26 @@
   <a href="{{RELATED_PROJECTS_URL}}">Related projects</a>
 </p>
 
-<br>
-
-<p align="center">
-  <img src="docs/images/hero.png" width="100%" alt="{{LITERAL_SCREEN_DESCRIPTION}}">
-  <br>
-  <sub>{{REAL_SCREENSHOT_PROVENANCE}}</sub>
-</p>
-
 > [!NOTE]
 > **{{SPECIFIC_COMMUNITY_WELCOME}}** [Join the discussion]({{DISCORD_URL}}).
 
 <p align="center">
-  <a href="#what-it-does">What it does</a> ·
-  <a href="#getting-started">Getting started</a> ·
-  <a href="#for-agents-and-scripts">Agents &amp; scripts</a> ·
-  <a href="#how-its-built">How it's built</a> ·
-  <a href="#status-and-roadmap">Status</a> ·
-  <a href="#downloads">Downloads</a> ·
-  <a href="#related-projects">Related projects</a> ·
-  <a href="#license-and-credits">License</a>
+  <a href="#what-it-is">What it is</a> · <a href="#what-it-does">What it does</a> ·
+  <a href="#how-it-works">How it works</a> · <a href="#use-cases">Use cases</a> ·
+  <a href="#how-to-use">How to use</a> · <a href="#why-use-it">Why use it</a> ·
+  <a href="#advantages">Advantages</a> · <a href="#disadvantages-and-limitations">Limitations</a> ·
+  <a href="#requirements">Requirements</a> · <a href="#installation">Installation</a> ·
+  <a href="#whats-included">What's included</a> · <a href="#acknowledgements">Acknowledgements</a> ·
+  <a href="#license">License</a>
 </p>
+
+## What it is
+
+{{PROJECT_TYPE_AND_INTENDED_READER}}
 
 ## What it does
 
-{{WORKFLOW_AND_WHO_USES_IT}}
+{{INPUT_ACTION_AND_OUTPUT}}
 
 <table>
   <tr>
@@ -75,49 +76,82 @@
   </tr>
 </table>
 
-## Getting started
+## How it works
 
-{{REQUIREMENTS_AND_WHAT_THE_EXAMPLE_PRODUCES}}
+{{WORKFLOW_OR_COMPONENT_BOUNDARY}}
 
-```sh
-{{INSTALL_COMMAND}}
-{{FIRST_USE_COMMAND}}
-```
-
-## For agents and scripts
-
-{{SUPPORTED_INTERFACES_AND_LIMITS}}
-
-```sh
-{{AGENT_OR_CLI_COMMAND}}
-```
-
-See the [CLI guide](docs/cli.md) and [control protocol](docs/control-protocol.md).
-
-## How it's built
-
-| Layer | Responsibility |
-| --- | --- |
-| {{LAYER}} | {{WHAT_IT_DOES}} |
+![{{DIAGRAM_DESCRIPTION}}](docs/images/workflow.svg)
 
 See [Architecture](docs/architecture.md).
 
-## Status and roadmap
+## Use cases
 
-{{VERIFIED_STATUS_WITH_METHOD_AND_KNOWN_GAPS}} See [Roadmap](ROADMAP.md).
+- {{TASK_CONTEXT_AND_RESULT}}
 
-## Downloads
+## How to use
+
+After [installation](#installation), run:
+
+```sh
+{{FIRST_USE_COMMAND}}
+```
+
+{{EXPECTED_RESULT}}. See the [CLI guide](docs/cli.md) and [control protocol](docs/control-protocol.md) for supported interfaces.
+
+## Why use it
+
+{{WHEN_THIS_APPROACH_IS_A_GOOD_FIT}}
+
+## Advantages
+
+- {{VERIFIABLE_BENEFIT_AND_EVIDENCE}}
+
+## Disadvantages and limitations
+
+- {{KNOWN_LIMIT_AND_WHO_IT_AFFECTS}}
+
+## Requirements
+
+{{SUPPORTED_PLATFORMS_RUNTIME_VERSIONS_AND_PERMISSIONS}}
+
+## Installation
+
+### Manual
+
+```sh
+{{MANUAL_INSTALL_COMMANDS}}
+```
+
+### With an AI agent
+
+```text
+Install {{PROJECT_NAME}} at {{PINNED_SOURCE_URL}} for {{SUPPORTED_HOST}}. Read the manual installation steps first and tell me which files and tools they affect. Ask before network access, installing dependencies or using an account. After approval, install only to {{EXPECTED_DESTINATION}}, run {{READ_ONLY_SMOKE_CHECK}}, and report what changed.
+```
+
+### Installers and one-liners
 
 | Platform | Artifact |
 | --- | --- |
 | {{PLATFORM}} | [{{FILENAME}}]({{DOWNLOAD_URL}}) |
 
-Verify the published [checksums]({{CHECKSUMS_URL}}).
+Verify the published [checksums]({{CHECKSUMS_URL}}) before running `{{VERIFIED_INSTALLER_COMMAND}}`.
 
-## Related projects
+## What's included
+
+{{SHIPPED_COMPONENTS_AND_WHERE_TO_FIND_THEM}}
+
+### Status and roadmap
+
+{{VERIFIED_STATUS_WITH_METHOD_AND_KNOWN_GAPS}}. See [Roadmap](ROADMAP.md).
+
+### Related projects
 
 [{{RELATED_PROJECT_NAME}}]({{RELATED_PROJECT_URL}}): {{RELATION_TO_THIS_PROJECT}}.
 
-## License and credits
+## Acknowledgements
+
+{{UPSTREAM_PROJECTS_CONTRIBUTIONS_AND_REVISIONS}}
+
+## License
 
 {{SPDX_ID}}. See [LICENSE](LICENSE), [NOTICE](NOTICE), and [asset attribution](ATTRIBUTION.md).

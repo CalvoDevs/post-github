@@ -4,7 +4,7 @@ description: "Trigger: README header, badge row, contents index, cabecera, insig
 license: MIT
 metadata:
   author: RamonsDka
-  version: "1.0"
+  version: "2.0"
 ---
 
 ## Activation Contract
@@ -13,17 +13,17 @@ Use to build or repair the first screen of a GitHub README. Use `github-post` fo
 
 ## Hard Rules
 
-Keep the exact header sequence in [Header recipes](references/headers.md). Center the link row and index. Caption the hero directly under the image and include every H2 in the index.
+Keep the cover, badges and index in that order for new headers; repair existing headers without reordering sound copy. Caption the cover directly under the image and include every H2 in the index. Use the core skill's preflight and ask before fetching assets or opening GitHub.
 
 ## Decision Gates
 
-Use semantic flat-square badges for craft and a separate Discord badge. Allow real GitHub counters and checks only in ramonsdev; use the dark label color and shared palette.
+Use semantic flat-square badges for craft and a separate Discord badge. Allow real GitHub counters and generic CI/last-commit badges only in ramonsdev; use the dark label color and shared palette. Consult the core skill's resource catalog for source and license notes.
 
 ## Execution Steps
 
-1. Copy the matching README template from the `github-post` toolkit (`assets/templates/`); replace its placeholders.
+1. For a new header, copy the matching header from the `github-post` toolkit (`assets/templates/`) and fill its placeholders. For a repair, retain the usable header and follow the [recipes](references/headers.md).
 2. Put the same visible tagline in the header and About. Keep it under 120 characters.
-3. Compute index anchors after the body is written. Open every one on GitHub, including duplicate headings with suffixes.
+3. Compute index anchors after the body is written. Open each on GitHub if permitted, including duplicate headings with suffixes. Report any unverified anchors.
 
 ## Output Contract
 

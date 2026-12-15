@@ -4,7 +4,7 @@ description: "Trigger: README cover, screenshot, social preview, portada, captur
 license: MIT
 metadata:
   author: RamonsDka
-  version: "1.0"
+  version: "2.0"
 ---
 
 ## Activation Contract
@@ -13,17 +13,17 @@ Use when creating a cover, terminal still, product screenshot or social preview 
 
 ## Hard Rules
 
-Write literal alt text that names the visible panels, text and values readers need. Use explicit empty alt for decoration only. Put provenance in the visible caption and check every exported image for private data.
+Before fetching assets, generating with a hosted tool or installing anything, follow the `github-post` preflight and get the needed permission. Write literal alt text; use empty alt for decoration only. Caption provenance and check every exported image for private data.
 
 ## Decision Gates
 
-Capture real app screens for a craft hero. Use local HTML for covers or recorded terminal output, freeze for clean terminal text, and shot-scraper for a web page with deterministic state.
+Prefer a real product capture, then licensed official artwork, then a labeled AI illustration, then a local HTML-rendered cover. Use the core resource catalog to verify source and rights. Never present an illustration as a real screen.
 
 ## Execution Steps
 
 1. Read [Capture recipes](references/capture.md). Use 1600×800 for covers, 1280×640 for social previews and 1200×800 for captures.
 2. Save sources, use a fixture where possible, and render the images.
-3. Inspect text and contrast at README width. Optimize PNGs with oxipng, then repeat the privacy and legibility check.
+3. Inspect text and contrast at README width. If oxipng is available, optimize PNGs and recheck privacy and legibility; report any omitted optimization.
 
 ## Output Contract
 

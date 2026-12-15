@@ -1,10 +1,10 @@
 # README section catalog
 
-Choose sections by reader need; this is a menu, not an obligatory order. Put the first working install/use path near the top, index each H2, and place License last. Sources: [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), [SoundCraft](https://github.com/storytold/soundcraft) and [Agent-Youtube](https://github.com/RamonsDka/agent-youtube). Replace bracketed slots; quoted lines are examples, not facts about your project.
+Use these examples to fill or extend the [structure blueprint](structure-blueprint.md). Adapt heading levels to the target README; for existing copy, preserve order unless a specific finding justifies a change. Link the first use example to Installation, index each H2, and place License last. Sources: [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), [SoundCraft](https://github.com/storytold/soundcraft) and [Agent-Youtube](https://github.com/RamonsDka/agent-youtube). Replace bracketed slots; quoted lines are examples, not facts about your project.
 
 ## What it does
 
-Use first when the name alone doesn't explain the job. Start with input, action and output; follow with evidence (see the header skill's screenshot table).
+Follow What it is with the input, action and output; follow with evidence (see the header skill's screenshot table).
 
 ```md
 ## What it does
@@ -142,7 +142,7 @@ Use to state exactly what supports the claims; ramonsdev puts an Important alert
 
 ## Credits
 
-Use before License, or combine them if both are short. Name upstream, contribution, license and revision where known.
+Use in Acknowledgements before License. In an existing README, a combined final License and credits section can stay if it is accurate. Name upstream, contribution, license and revision where known.
 
 ```md
 ## Credits

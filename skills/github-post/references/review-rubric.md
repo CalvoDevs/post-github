@@ -1,6 +1,6 @@
 # Pre-publish review rubric
 
-Use after the [workflow](workflow.md) and `github-post-lint`. The scoring scale is a proposed editorial aid; criteria follow [research decisions](https://github.com/RamonsDka/post-github/blob/main/docs/research/decisions.md), the [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), and the [Agent-Youtube](https://github.com/RamonsDka/agent-youtube) and [SoundCraft](https://github.com/storytold/soundcraft) READMEs.
+Use during the initial [DIFF-AUDIT](audit-mode.md) and again after authorized edits and `github-post-lint`. Score only observed evidence; mark unavailable checks as unverified. When an item has no evidence for a higher score, score it at 0 and note which evidence would change it. The scoring scale is a proposed editorial aid; criteria follow [research decisions](https://github.com/RamonsDka/post-github/blob/main/docs/research/decisions.md), the [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md), and the [Agent-Youtube](https://github.com/RamonsDka/agent-youtube) and [SoundCraft](https://github.com/storytold/soundcraft) READMEs.
 
 | Item | 0 | 1 | 2 |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Use after the [workflow](workflow.md) and `github-post-lint`. The scoring scale 
 | Checks | Checks omitted or failing | Local checks only; remote/render check pending | Structure, links, formatting and actual GitHub rendering checked |
 | Rights | License or attribution uncertain | Code license clear, asset terms pending | Last License H2, upstream credits and separate rights verified |
 
-Record a score from 0–18. A score of 2 can mean omitting a visual or badge that would add no evidence, as long as the reader has accessible proof where needed. Do not average away a privacy leak, uncertain rights, broken first-use path or failed gate. Fix or report each unresolved item before asking for publication approval.
+Record a score from 0–18. Do not award full credit for an unverified claim. Judge whether an optional asset earns its place; never add misleading visuals or badges to raise a score. Do not average away a privacy leak, uncertain rights, broken first-use path or failed gate. Fix or report each unresolved item before asking for publication approval.
 
 ```text
 Register: [craft / ramonsdev / explicit hybrid]

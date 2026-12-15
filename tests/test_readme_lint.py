@@ -35,6 +35,40 @@ class ReadmeLint(unittest.TestCase):
         self.assertEqual((result.returncode, result.stdout, result.stderr), (0, '', ''))
         self.assertEqual(fixture.read_bytes(), before)
 
+    def test_templates_follow_blueprint(self):
+        headings = [
+            'What it is', 'What it does', 'How it works', 'Use cases', 'How to use',
+            'Why use it', 'Advantages', 'Disadvantages and limitations', 'Requirements',
+            'Installation', "What's included", 'Acknowledgements', 'License',
+        ]
+        for register in ('craft', 'ramonsdev'):
+            with self.subTest(register=register):
+                template = ROOT / 'templates' / f'README.{register}.md'
+                content = template.read_text(encoding='utf-8')
+                self.assertEqual([line[3:] for line in content.splitlines() if line.startswith('## ')],
+                                 headings)
+                header, body = content.split('\n## What it is\n', 1)
+                cover = 'docs/images/hero.png' if register == 'craft' else 'docs/assets/banner.svg'
+                self.assertLess(header.index(f'src="{cover}"'), header.index('https://img.shields.io/'))
+                self.assertLess(header.index('https://img.shields.io/'), header.index('href="#what-it-is"'))
+                workflow = body.split('\n## How it works\n', 1)[1].split('\n## ', 1)[0]
+                self.assertRegex(workflow, r'!\[[^\]]+\]\(docs/[^)]+\.svg\)')
+                install = body.split('\n## Installation\n', 1)[1].split('\n## ', 1)[0]
+                self.assertEqual([line[4:] for line in install.splitlines() if line.startswith('### ')],
+                                 ['Manual', 'With an AI agent', 'Installers and one-liners'])
+                prompt = install.split('\n### With an AI agent\n', 1)[1].split('\n### ', 1)[0]
+                self.assertRegex(prompt, r'```text\n\S[^\n]*\n```')
+
+    def test_templates_pass_lint_before_asset_paths_are_filled(self):
+        for register in ('craft', 'ramonsdev'):
+            with self.subTest(register=register):
+                template = ROOT / 'templates' / f'README.{register}.md'
+                before = template.read_bytes()
+                # The scaffold refers to assets and docs in the destination project.
+                self.assertEqual(self.check_json(template, [], '--register', register,
+                                                 '--disable', 'relative-target'), '[]\n')
+                self.assertEqual(template.read_bytes(), before)
+
     def test_findings(self):
         fixture = FIXTURES / 'fail.md'
         before = fixture.read_bytes()

@@ -2,6 +2,8 @@
 
 The [Agent-Youtube sources](https://github.com/RamonsDka/agent-youtube/tree/main/docs/assets/src) show the accepted cover and terminal treatment. Its cover uses a dark radial background, a thin header rule, large type and ordered cards with one accent. Its terminal pages keep the captured text in `<pre>` with a title and scope line. Use `assets/templates/` inside installed `github-post` (or `templates/` in the checkout) and substitute `{{PLACEHOLDERS}}`, escaping HTML in inserted text. Do not pass live credentials to a capture command.
 
+For every register, start with a real product capture when possible. Use the core `github-post` preflight for sourcing order, browser alternatives and permission before network, installs or account use.
+
 ## Local HTML
 
 Set `skill_dir` to the installed `github-post` directory or the checkout root. From the target repository, edit the source files in `docs/assets/src/`, then render with:
@@ -30,11 +32,10 @@ Use a plain, already sanitized transcript for freeze, or capture a known-safe co
 ```sh
 freeze docs/assets/src/demo.txt --window --theme github-dark -o docs/assets/terminal.png
 freeze --execute 'git --version' --window -o docs/assets/tool-version.png
-shot-scraper install
 shot-scraper 'http://127.0.0.1:8000/demo' --width 1200 --height 800 -o docs/assets/web.png
 ```
 
-For a web fixture, wait for fonts and content rather than taking the first frame. Set viewport and theme, disable animations for stills, and capture the same state after schema/fixture changes. If the app exposes a screenshot command, prefer that for product evidence; use a demo project rather than an account with private content. Inspect the actual PNG dimensions and crop before use.
+If shot-scraper needs its browser, propose `shot-scraper install` and wait for approval before any downloads. For a web fixture, wait for fonts and content rather than taking the first frame. Set viewport and theme, disable animations for stills, and capture the same state after schema/fixture changes. If the app exposes a screenshot command, prefer that for product evidence; use a demo project rather than an account with private content. Inspect the actual PNG dimensions and crop before use.
 
 Pair feature screenshots in a two-column table, with the description underneath each image or a caption row. Link narrower crops to the full-size asset. Write alt text long enough to describe concrete panels, values and visible labels (often 30–70 words for a dense capture), without copying the caption. Use `alt=""` for redundant decoration, such as a family-table icon immediately beside its app name.
 

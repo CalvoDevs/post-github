@@ -4,7 +4,7 @@ description: "Trigger: README lint, broken links, markdownlint, lychee, revisar 
 license: MIT
 metadata:
   author: RamonsDka
-  version: "1.0"
+  version: "2.0"
 ---
 
 ## Activation Contract
@@ -13,7 +13,7 @@ Use before a README handoff or when fixing its structure, links or image markup.
 
 ## Hard Rules
 
-Do not disable a rule just to clear the report. A host failure is different from a broken link. Open the final page and assets; lint cannot prove privacy, alt-text quality or provenance.
+Do not disable a rule just to clear the report. A host failure is different from a broken link. Lint cannot prove privacy, alt-text quality or provenance. Follow the `github-post` preflight; ask before any install or remote check.
 
 ## Decision Gates
 
@@ -22,8 +22,8 @@ Set `--register craft` or `--register ramonsdev` for a single register. Omit the
 ## Execution Steps
 
 1. Run `python3 <github-post-dir>/scripts/readme_lint.py README.md` with the target README path and register.
-2. Run lychee and markdownlint-cli2 in the target repository. Use [Lint gates](references/lint.md) for flags, rule IDs and exclusions.
-3. Follow the TOC and inspect the images on GitHub in both themes.
+2. Run Markdown and offline link checks if the tools are available. Use [Lint gates](references/lint.md) for flags, rule IDs and exclusions.
+3. With permission, check remote links and inspect the TOC and images on GitHub in both themes. Otherwise mark these checks unverified.
 
 ## Output Contract
 

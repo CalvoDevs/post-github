@@ -1,6 +1,8 @@
 <div align="center">
   <img src="docs/assets/banner.svg" width="100%" alt="{{PROJECT_NAME}}: {{LITERAL_BANNER_DESCRIPTION}}">
   <br>
+  <sub>{{BANNER_PROVENANCE}}</sub>
+  <h1>{{PROJECT_NAME}}</h1>
   <b>{{EXACT_ABOUT_TAGLINE_UNDER_120_CHARACTERS}}</b>
   <br>
   {{SUBTITLE_WITH_SCOPE}}
@@ -24,27 +26,34 @@
 
 ---
 
-<p align="center">
-  <img src="docs/assets/hero.png" width="92%" alt="{{LITERAL_HERO_DESCRIPTION}}">
-  <br>
-  <sub>{{FIXTURE_OR_CAPTURE_PROVENANCE_AND_ANY_REDACTION}}</sub>
-</p>
-
 > [!IMPORTANT]
 > - **What was tested:** {{EXACT_SCENARIO_AND_RESULT}}.
 > - **Where and when:** {{OS_RUNTIME_VERSION_PROJECT_REVISION_AND_DATE}}.
 > - **Scope:** {{FIXTURE_OR_LIVE_DATA_AND_OMITTED_ACTIONS}}.
 
 <p align="center">
-  <a href="#what-it-does">What it does</a> · <a href="#installation">Installation</a> ·
-  <a href="#usage">Usage</a> · <a href="#how-it-works">How it works</a> ·
-  <a href="#guides">Guides</a> · <a href="#testing">Testing</a> ·
-  <a href="#credits">Credits</a> · <a href="#license">License</a>
+  <a href="#what-it-is">What it is</a> · <a href="#what-it-does">What it does</a> ·
+  <a href="#how-it-works">How it works</a> · <a href="#use-cases">Use cases</a> ·
+  <a href="#how-to-use">How to use</a> · <a href="#why-use-it">Why use it</a> ·
+  <a href="#advantages">Advantages</a> · <a href="#disadvantages-and-limitations">Limitations</a> ·
+  <a href="#requirements">Requirements</a> · <a href="#installation">Installation</a> ·
+  <a href="#whats-included">What's included</a> · <a href="#acknowledgements">Acknowledgements</a> ·
+  <a href="#license">License</a>
 </p>
+
+## What it is
+
+{{PROJECT_TYPE_AND_INTENDED_READER}}
 
 ## What it does
 
 {{SPECIFIC_TASK_AND_RESULT}}
+
+<p align="center">
+  <img src="docs/assets/hero.png" width="92%" alt="{{LITERAL_RESULT_DESCRIPTION}}">
+  <br>
+  <sub>{{FIXTURE_OR_CAPTURE_PROVENANCE_AND_ANY_REDACTION}}</sub>
+</p>
 
 <table>
   <tr>
@@ -53,15 +62,19 @@
   </tr>
 </table>
 
-## Installation
+## How it works
 
-{{REQUIREMENTS_AND_INSTALL_SCOPE}}
+{{COMPONENTS_AND_THE_DATA_THEY_HANDLE}}
 
-```sh
-{{INSTALL_COMMAND}}
-```
+![{{DIAGRAM_DESCRIPTION}}](docs/assets/workflow.svg)
 
-## Usage
+## Use cases
+
+- {{TASK_CONTEXT_AND_RESULT}}
+
+## How to use
+
+After [installation](#installation), run:
 
 ```sh
 {{FIRST_USE_COMMAND}}
@@ -69,11 +82,7 @@
 
 {{EXPECTED_OUTPUT_AND_WHAT_TO_DO_WITH_IT}}
 
-## How it works
-
-{{COMPONENTS_AND_THE_DATA_THEY_HANDLE}}
-
-## Guides
+### Guides
 
 | To | Read |
 | --- | --- |
@@ -82,7 +91,7 @@
 | Diagnose an error | [Troubleshooting](docs/troubleshooting.md) |
 | Check scope and decisions | [ODD task](odd/tasks/{{REPO}}.md) |
 
-## Testing
+### Testing
 
 ```sh
 {{REPRODUCIBLE_TEST_COMMAND}}
@@ -90,7 +99,49 @@
 
 {{OBSERVED_RESULT_AND_LIMITS}}
 
-## Credits
+## Why use it
+
+{{WHEN_THIS_APPROACH_IS_A_GOOD_FIT}}
+
+## Advantages
+
+- {{VERIFIABLE_BENEFIT_AND_EVIDENCE}}
+
+## Disadvantages and limitations
+
+- {{KNOWN_LIMIT_AND_WHO_IT_AFFECTS}}
+
+## Requirements
+
+{{SUPPORTED_PLATFORMS_HOST_VERSIONS_AND_PERMISSIONS}}
+
+## Installation
+
+### Manual
+
+```sh
+{{MANUAL_INSTALL_COMMANDS}}
+```
+
+### With an AI agent
+
+```text
+Install {{PROJECT_NAME}} at {{PINNED_SOURCE_URL}} for {{SUPPORTED_HOST}}. Read the manual installation steps first and tell me which files and tools they affect. Ask before network access, installing dependencies or using an account. After approval, install only to {{EXPECTED_DESTINATION}}, run {{READ_ONLY_SMOKE_CHECK}}, and report what changed.
+```
+
+### Installers and one-liners
+
+Verify the pinned installer from {{INSTALLER_SOURCE_AND_CHECKSUM}} before running:
+
+```sh
+{{VERIFIED_INSTALLER_COMMAND}}
+```
+
+## What's included
+
+{{SHIPPED_COMPONENTS_AND_WHERE_TO_FIND_THEM}}
+
+## Acknowledgements
 
 {{SOURCE_PROJECTS_PINNED_REVISIONS_AND_LICENSES}}
 

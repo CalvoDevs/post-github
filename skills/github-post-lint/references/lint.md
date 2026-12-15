@@ -24,7 +24,7 @@ Examples refer to the bundled linter and its failing fixture; style sources are 
 | `license-last` | `Move License to the last H2.` | Put Credits before License, or use `## License and credits` as the last H2. Licence and Licencia also match. |
 | `tagline` | `Tagline must be under 120 characters (found 130).` | Put a short bold sentence after the main title and before the first H2, e.g. `**Draft and check your YouTube content before you publish.**` Match About by hand. |
 
-The parser covers this pack's Markdown/HTML, not all GitHub Flavored Markdown. It can't confirm cross-document fragments, remote status, actual readability, privacy or provenance. Open both themes, mobile width, index links and images. Never fix a lint finding by adding fake alt text, an empty caption or a false license.
+The parser covers this pack's Markdown/HTML, not all GitHub Flavored Markdown. Compare section purposes against the core skill's structure blueprint during DIFF-AUDIT; the linter does not require literal blueprint headings or reorder existing prose. It can't confirm cross-document fragments, remote status, actual readability, privacy or provenance. Open both themes, mobile width, index links and images. Never fix a lint finding by adding fake alt text, an empty caption or a false license.
 
 ## Markdown and link configuration
 
@@ -46,7 +46,7 @@ Copy `.markdownlint-cli2.jsonc` to the target repository. This permits the HTML 
 }
 ```
 
-Copy `lychee.toml` to the target root. Keep remote checks enabled for publication and use `--offline` only for a separate local pass. Don't whitelist 403s or 404s just to make CI green; document narrowly scoped exceptions after checking the link yourself.
+Copy `lychee.toml` to the target root when needed. Run `--offline` for the local pass. Ask before reaching the network for remote checks; if permission or tooling is missing, report them as unverified. Don't whitelist 403s or 404s just to make CI green; document narrowly scoped exceptions after checking the link yourself.
 
 ```toml
 max_retries = 2
