@@ -12,6 +12,9 @@ Workspace: ~/p/post-github, branch feat/readme-skills-v2. Previous feature: odd/
 - S5 (incremental audit): "cuando audita un redme si va a hacer un cambio lo reace completamente aunque no sea nescesario ... lo que se debe de hacer son esas modificaciones no reacerlo entero, eso se hace solo si es necsesario, si esta mal y es recomendable o sale mas barato y mejor reacerlo entero."
 - S6 (capability preflight): "con relacion a las imagenes, se consigues de varias maneras, si se puedes se buscan en intener, se pueden generar con la IA, tambien hacer capturas del producto esto es importante ... el donde se instala sta skills no tiene las hherramientas para hacer capturass, buscar en la red, generar imagenes, ect.. buscar alternativas o instalarlas, decirle a la ia que hay que hacer eso y solicitar los permisos, ect..."
 - S7 (global trigger): "es una skills global que desde que un usuario diga sube esto a gh osea github ya esta skills salga y haga su proceso de verificacion, recomendaciones, propuestas, ect..." and "quiero que sea super potente, completa y de mucha utilidad. multifuncional." / "vamos mejorala y actualizala en mi repo."
+- S8 (resources): "los recursos era para que los usaras y lo integraras, son estos https://github.com/lowlighter/metrics https://github.com/alexandresanlim/Badges4-README.md-Profile https://github.com/inttter/md-badges https://github.com/jal-co/shieldcn"
+- S9 (CalvoDev identity): "tengo una comunidad mia mi discord https://discord.gg/gbRjqCsv7 se llama CalvoDev / la pagian de la wiki que es mia https://wiki.rdktech.us/ / https://www.youtube.com/@Calvo-Dev mi youtube / por lo que tiene que borrar todo lo de gentlemanprograming y lo RamonsDK-DEV ya que ahora todo lo relacionado con migo es CalvoDev / mi linea grafica o logo son: /home/rdk/2.- Linea Grafica/Rediseñar_logo_circular_de_CalvoDev_f1009018.jpg /home/rdk/2.- Linea Grafica/Generate_Discord_welcome_design_63ae1d3a.jpg /home/rdk/2.- Linea Grafica/Create_programming_content_ads_39bc5549.jpg /home/rdk/2.- Linea Grafica/Crear_contenido_publicitario_par…_c8959ccd_2K.jpg" Brand observed: dark navy background, cyan-to-blue glow (#22d3ee-ish to #2563eb-ish), circuit-brain bald bearded avatar with glasses, wordmark "CalvoDev" (Calvo white/light, Dev blue), taglines "TECH & CODE", "SOFTWARE DEVELOPER", "Learn · Build · Grow · Connect". GitHub account stays RamonsDka (real account URL).
+- S10 (repo post): "cuando termine de todo quiero que este repo de gh lo verifiques y si tienes que modificarlo y agregarle imagenes, info, ect... o reacerlo pues haslo" and "actualiza todo, el repo, lo que tengo instalado aqui y todo / haz un buen trabajo, genera imagenes y todo lo que haga falta"
 
 ## Tasks
 
@@ -19,8 +22,13 @@ Workspace: ~/p/post-github, branch feat/readme-skills-v2. Previous feature: odd/
 - T2 [S2] new skill github-post-stack (stack-diagram pinned upstream 7165b892bfabc6541da626d64e2821d6e007f971, small output, generated fallback icons) — writer — commit: dd88873
 - T3 [S3,S4,S5,S6,S7] github-post: resource catalog, structure blueprint, incremental-audit gate, capability preflight, "upload to GitHub" trigger — writer — commit: b261b0d
 - T4 [all] installer, tests, README/CHANGELOG, global reinstall + verify — writer — commit: bffda6c
+- T5 [S8] integrate metrics, Badges4, md-badges, shieldcn into badge/resource references — writer — commit: a27f07a
+- T6 [S9] CalvoDev identity across skills, templates, register, research docs — writer — commit: 6ef78b7
+- T7 [S8,S9,S10] audit and upgrade the repo README with CalvoDev brand assets, cover, compact diagrams, stack diagram, badges — writer — commit:
+- T8 [S10] full checks, global reinstall, merge and push to GitHub, repo metadata — parent — commit:
 
 ## Log
 
 - L1: (user, verbatim summary of request = S1–S7 above; full message in session) "quiero modificar esta skills o sistema de creacion de readme de gh, quiero hacerles mejoras, integraciones, verificarla, auditarlas, ect.... ... vamos mejorala y actualizala en mi repo."
 - L2: Evidence (parent): T1 b33840b, T2 dd88873, T3 b261b0d, T4 bffda6c. Full suite 19/19 with ARCHIFY_DIR; test_install 7 PASS. Global reinstall (old v1 copies backed up to /tmp/post-github-skills-backup-1797334312, then install.sh --with-tools exit 0): 6 skills v2.0 in ~/.agents/skills and ~/.claude/skills, archify link, vendor/stack-diagram at 7165b89. Smoke: minimal.workflow.json exported 596x440 colored lanes/nodes matching the S1 reference; SVG ~187 KB (Archify embeds woff2 font subsets) so the 60 KB budget only warns. Stack PNG render not exercised (Playwright not installed; skill asks to install). Slice >400 lines across 4 commits.
+- L3: (user) S8-S10 request, verbatim parts quoted in S8, S9, S10.
