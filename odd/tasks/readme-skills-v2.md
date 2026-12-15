@@ -1,0 +1,26 @@
+# README skills v2
+
+Upgrade the Post-GitHub skill pack: compact colorful diagrams, a stack-diagram skill, a standard README structure, incremental audits, tool/capability preflight and auto-trigger on "upload to GitHub".
+Workspace: ~/p/post-github, branch feat/readme-skills-v2. Previous feature: odd/tasks/post-github.md.
+
+## Specs
+
+- S1 (Archify rule): "quiero que solo genere un solo Architecture, workflow and ERD SVGs pero que sea pequeño, no tan grande de tamaño, una imagen pequeña, y que lo genere mas colorido y botonito, algo como esto: /tmp/gpAPknwM/pi-clipboard-258e2a60-95c8-46b7-83ab-c37fceb20bd2.png asi con colores, ect...  agregale esa regla." Reference image: dark navy background, rounded lane panels numbered ("01 / Author", "02 / Checks", "EX / Owner" dashed), small rounded nodes each with its own hue (teal, cyan, orange, pink/magenta) with a tiny icon + bold title + mono subtitle, labelled pill edges ("revise", "findings", "clean", "pass"), ~840x530 px.
+- S2 (stack-diagram skill): "me gustaria agregar otra skils de diagrama este:https://github.com/caru-ini/stack-diagram me gusta porque lo presenta mas sencillo, simple y graufico, con iconos o sluetas y asi es bien entendible, agregale una regla o conidicon igual de que lo que genere la imagen sea pequeña y que esos iconos cunado no hayan o no existan que lo genere,me gustan estos estilos y forma de diseno: /tmp/gpAPknwM/pi-clipboard-a262f5f3-9a71-4573-8202-4f96b9ac0e00.png" Reference image: window chrome, breadcrumb + title + one-line description, grid-paper canvas, white rounded logo tiles, vendor group boxes (one highlighted in orange), blue labelled primary-flow arrows, grey secondary arrows, legend, footer "icons: svgl / generic · made with stack-diagram". Upstream is MIT (caru-ini/stack-diagram).
+- S3 (resource catalog): "ahora te pasare recursos paginas, repos, ect.. para que tengas de donde sacar, iconos, imsignias, ect.. y tengas de donde sacar para que mejores lo mejor posible los readme" — a catalog of icon/badge/image sources the skills consult, ready to receive the user's upcoming links.
+- S4 (README structure): "me gusta que los readme de mis repos de gh tenga si o si - portadas, - isignias, indice, ect... - imagenes, capturas, flujos, diagramas, ect.. - una muy buena estructura, buen detalle, multiples manera de instalacion ya sea manual o con ia, ect.." and "QUE ES, QUE HACE, COMO LO HACE, DONDE SE USA, COMO SE USA, PORQUE SE USA, VENTAJAS, DESVENTAJAS, COMO SE INSTALA, MANUAL, CON IA, REQUISITOS, INSTALADORES, QUE TRAE, AGRDECIMIENTO si es necesario, LICENCIA." — plus researched recommendations/proposals ("necesito que investigues y me des recomendaciones, propuestas, ideas").
+- S5 (incremental audit): "cuando audita un redme si va a hacer un cambio lo reace completamente aunque no sea nescesario ... lo que se debe de hacer son esas modificaciones no reacerlo entero, eso se hace solo si es necsesario, si esta mal y es recomendable o sale mas barato y mejor reacerlo entero."
+- S6 (capability preflight): "con relacion a las imagenes, se consigues de varias maneras, si se puedes se buscan en intener, se pueden generar con la IA, tambien hacer capturas del producto esto es importante ... el donde se instala sta skills no tiene las hherramientas para hacer capturass, buscar en la red, generar imagenes, ect.. buscar alternativas o instalarlas, decirle a la ia que hay que hacer eso y solicitar los permisos, ect..."
+- S7 (global trigger): "es una skills global que desde que un usuario diga sube esto a gh osea github ya esta skills salga y haga su proceso de verificacion, recomendaciones, propuestas, ect..." and "quiero que sea super potente, completa y de mucha utilidad. multifuncional." / "vamos mejorala y actualizala en mi repo."
+
+## Tasks
+
+- T1 [S1] github-post-diagrams: compact colorful single-diagram rule + palette/size guide + check — writer — commit: b33840b
+- T2 [S2] new skill github-post-stack (stack-diagram pinned upstream 7165b892bfabc6541da626d64e2821d6e007f971, small output, generated fallback icons) — writer — commit: dd88873
+- T3 [S3,S4,S5,S6,S7] github-post: resource catalog, structure blueprint, incremental-audit gate, capability preflight, "upload to GitHub" trigger — writer — commit: b261b0d
+- T4 [all] installer, tests, README/CHANGELOG, global reinstall + verify — writer — commit: bffda6c
+
+## Log
+
+- L1: (user, verbatim summary of request = S1–S7 above; full message in session) "quiero modificar esta skills o sistema de creacion de readme de gh, quiero hacerles mejoras, integraciones, verificarla, auditarlas, ect.... ... vamos mejorala y actualizala en mi repo."
+- L2: Evidence (parent): T1 b33840b, T2 dd88873, T3 b261b0d, T4 bffda6c. Full suite 19/19 with ARCHIFY_DIR; test_install 7 PASS. Global reinstall (old v1 copies backed up to /tmp/post-github-skills-backup-1797334312, then install.sh --with-tools exit 0): 6 skills v2.0 in ~/.agents/skills and ~/.claude/skills, archify link, vendor/stack-diagram at 7165b89. Smoke: minimal.workflow.json exported 596x440 colored lanes/nodes matching the S1 reference; SVG ~187 KB (Archify embeds woff2 font subsets) so the 60 KB budget only warns. Stack PNG render not exercised (Playwright not installed; skill asks to install). Slice >400 lines across 4 commits.
