@@ -2,12 +2,14 @@
 """Export dark and light README SVGs from Archify JSON IR."""
 import argparse
 import json
+import math
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
 import time
+from xml.etree import ElementTree
 
 sys.dont_write_bytecode = True
 from browser import archify_browser, browsers, no_browser, BrowserError
@@ -15,6 +17,34 @@ from browser import archify_browser, browsers, no_browser, BrowserError
 TYPES = ('architecture', 'workflow', 'sequence', 'dataflow', 'lifecycle',
          'erd', 'class', 'tree', 'timeline', 'waterfall')
 THEMES = ('dark', 'light')
+README_NODES = {'architecture': 'components', 'workflow': 'nodes', 'erd': 'entities'}
+MAX_WIDTH, MAX_HEIGHT, MAX_BYTES, MAX_NODES = 900, 560, 60_000, 8
+
+
+def warn_budget(name, overages):
+    if overages:
+        print(f'diagram.py: warning: {name}: {"; ".join(overages)}', file=sys.stderr)
+
+
+def check_svg_budget(svg, name):
+    data = svg.read_bytes()
+    overages = []
+    try:
+        root = ElementTree.fromstring(data)
+        if root.tag not in ('svg', '{http://www.w3.org/2000/svg}svg'):
+            raise ValueError('not an SVG')
+        values = root.get('viewBox', '').replace(',', ' ').split()
+        x, y, width, height = map(float, values)
+        if not all(map(math.isfinite, (x, y, width, height))) or min(width, height) <= 0:
+            raise ValueError('invalid SVG viewBox')
+    except (ElementTree.ParseError, ValueError):
+        overages.append('could not measure SVG viewBox')
+    else:
+        if width > MAX_WIDTH or height > MAX_HEIGHT:
+            overages.append(f'viewBox {values[2]}x{values[3]} exceeds {MAX_WIDTH}x{MAX_HEIGHT}')
+    if len(data) > MAX_BYTES:
+        overages.append(f'{len(data)} bytes exceeds {MAX_BYTES}')
+    warn_budget(name, overages)
 
 
 def preview(node, entry, kind, source, html, quality, env):
@@ -62,7 +92,10 @@ def export(node, entry, kind, source, stem, quality):
                 continue
             outputs = [stem.with_name(f'{stem.name}-{theme}.svg') for theme in THEMES]
             for theme, output in zip(THEMES, outputs):
-                shutil.copyfile(attempt / f'{theme}.svg', output)
+                svg = attempt / f'{theme}.svg'
+                if kind in README_NODES:
+                    check_svg_budget(svg, output.name)
+                shutil.copyfile(svg, output)
                 print(output)
             return
     raise no_browser(errors)
@@ -70,7 +103,12 @@ def export(node, entry, kind, source, stem, quality):
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    parser = argparse.ArgumentParser(description=__doc__, epilog='Exit codes: 0 exported, 1 export failed, 2 usage or input error.')
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        epilog=f'For architecture, workflow and ERD, warn above {MAX_WIDTH}x{MAX_HEIGHT} viewBox units, '
+               f'{MAX_BYTES} bytes per SVG or {MAX_NODES} nodes. '
+               'Exit codes: 0 exported (including with warnings), 1 export failed, 2 usage or input error.',
+    )
     parser.add_argument('ir', type=Path, help='Archify JSON IR with diagram_type')
     parser.add_argument('stem', type=Path, help='Output stem (without .svg) in an existing directory')
     parser.add_argument('--archify-dir', type=Path, default=root / 'vendor/archify/archify',
@@ -100,6 +138,9 @@ def main():
     except (BrowserError, OSError) as error:
         print(f'diagram.py: {error}', file=sys.stderr)
         return 1
+    nodes = ir.get(README_NODES.get(kind))
+    if isinstance(nodes, list) and len(nodes) > MAX_NODES:
+        warn_budget(source.name, [f'{len(nodes)} nodes exceeds {MAX_NODES}'])
     return 0
 
 

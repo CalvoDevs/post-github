@@ -25,4 +25,4 @@ First choice: short README flowchart
 Caption: public metadata and authenticated operations are separate; omit unverified routes
 ```
 
-If the figure must work outside GitHub, export both themes to assets; see [embedding](embedding.md). Use [validated Archify IR starters](archify-ir.md) or [Mermaid snippets](mermaid.md) to get the syntax, not the project facts.
+Only architecture, workflow, and ERD get Archify figures in the README. Use the other Archify views in linked docs. Apply the [figure and size limits](compact-colorful.md) before choosing a second view. If the figure must work outside GitHub, export both themes to assets; see [embedding](embedding.md). Use [validated Archify IR starters](archify-ir.md) or [Mermaid snippets](mermaid.md) to get the syntax, not the project facts.

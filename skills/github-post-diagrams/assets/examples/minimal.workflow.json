@@ -1,17 +1,26 @@
 {
   "schema_version": 2,
   "diagram_type": "workflow",
-  "meta": { "title": "Draft approval", "output": "draft.html", "quality_profile": "standard" },
-  "lanes": [{ "id": "review", "label": "Reviewer" }, { "id": "drafting", "label": "Drafting tool" }],
-  "nodes": [
-    { "id": "draft", "lane": "drafting", "col": 0, "type": "backend", "label": "Prepare draft" },
-    { "id": "gate", "lane": "review", "col": 1, "type": "security", "label": "Review draft" },
-    { "id": "publish", "lane": "drafting", "col": 2, "type": "backend", "label": "Publish" },
-    { "id": "hold", "lane": "review", "col": 2, "type": "external", "label": "Keep as draft" }
+  "meta": { "title": "Draft approval", "output": "draft.html", "quality_profile": "standard", "legend": { "mode": "hidden" } },
+  "lanes": [
+    { "id": "author", "label": "Author" },
+    { "id": "checks", "label": "Checks" },
+    { "id": "owner", "label": "Owner", "variant": "exception" }
   ],
-  "mainPath": ["draft", "gate", "publish"],
+  "nodes": [
+    { "id": "draft", "lane": "author", "col": 0, "type": "frontend", "label": "Draft", "sublabel": "README" },
+    { "id": "lint", "lane": "checks", "col": 1, "type": "backend", "label": "Lint", "sublabel": "links and style" },
+    { "id": "fix", "lane": "checks", "col": 0, "type": "messagebus", "label": "Fix findings", "sublabel": "before review", "icon": "flag" },
+    { "id": "gate", "lane": "owner", "col": 2, "type": "security", "label": "Review draft", "sublabel": "owner approval" },
+    { "id": "publish", "lane": "author", "col": 3, "type": "frontend", "label": "Publish", "sublabel": "GitHub" },
+    { "id": "hold", "lane": "owner", "col": 3, "type": "security", "label": "Keep as draft", "sublabel": "no publish", "icon": "stop" }
+  ],
+  "mainPath": ["draft", "lint", "gate", "publish"],
   "edges": [
-    { "id": "submit", "from": "draft", "to": "gate" },
+    { "id": "submit", "from": "draft", "to": "lint", "role": "main" },
+    { "id": "review", "from": "lint", "to": "gate", "label": "Clean", "role": "main" },
+    { "id": "findings", "from": "lint", "to": "fix", "label": "Findings", "role": "error" },
+    { "id": "revise", "from": "fix", "to": "draft", "label": "Revise", "role": "return" },
     { "id": "accept", "from": "gate", "to": "publish", "label": "Approved", "variant": "emphasis" },
     { "id": "decline", "from": "gate", "to": "hold", "label": "No approval", "role": "branch" }
   ]

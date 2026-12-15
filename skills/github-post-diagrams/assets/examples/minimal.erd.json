@@ -4,10 +4,10 @@
   "meta": { "title": "Orders and payments", "output": "orders.html", "quality_profile": "standard" },
   "layout": { "mode": "grid" },
   "entities": [
-    { "id": "orders", "label": "orders", "row": 0, "col": 0, "attributes": [
+    { "id": "orders", "label": "orders", "tag": "Ordering", "row": 0, "col": 0, "attributes": [
       { "name": "id", "type": "bigint", "key": "pk" }
     ] },
-    { "id": "payments", "label": "payments", "row": 0, "col": 1, "attributes": [
+    { "id": "payments", "label": "payments", "tag": "Billing", "row": 0, "col": 1, "attributes": [
       { "name": "id", "type": "bigint", "key": "pk" },
       { "name": "order_id", "type": "bigint", "key": "fk", "references": "orders.id" }
     ] }

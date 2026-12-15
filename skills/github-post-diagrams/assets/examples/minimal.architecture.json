@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "diagram_type": "architecture",
-  "meta": { "title": "App and storage", "output": "app.html", "quality_profile": "standard" },
+  "meta": { "title": "App and storage", "output": "app.html", "quality_profile": "standard", "legend": { "mode": "hidden" } },
   "layout": { "mode": "auto" },
   "components": [
-    { "id": "browser", "type": "external", "label": "Browser" },
-    { "id": "app", "type": "backend", "label": "Web app" },
-    { "id": "store", "type": "database", "label": "Database" }
+    { "id": "browser", "type": "frontend", "label": "Browser", "sublabel": "user requests" },
+    { "id": "app", "type": "backend", "label": "Web app", "sublabel": "order API" },
+    { "id": "store", "type": "database", "label": "Database", "sublabel": "order records" }
   ],
   "connections": [
     { "id": "open", "from": "browser", "to": "app", "label": "HTTPS" },

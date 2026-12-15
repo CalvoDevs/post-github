@@ -39,7 +39,7 @@ python3 "$skill_dir/scripts/diagram.py" docs/diagrams/src/orders.erd.json \
   docs/diagrams/orders --archify-dir "$archify_dir"
 ```
 
-This produces `orders-dark.svg` and `orders-light.svg`, using the IR's `diagram_type` and quality. Use `--archify-dir` with another pinned checkout. The manual equivalent uses a local browser and preview in a scratch directory; wait for verified HTML, then stop preview with Ctrl-C before exporting:
+This produces `orders-dark.svg` and `orders-light.svg`, using the IR's `diagram_type` and quality. For architecture, workflow, and ERD, the wrapper warns on stderr for more than 8 source nodes or any SVG over 900 × 560 viewBox units or 60,000 bytes. A budget warning still exports both files and exits 0. See the [compact, colorful rules](compact-colorful.md) for repairs and the font overhead caveat. Use `--archify-dir` with another pinned checkout. The manual equivalent uses a local browser and preview in a scratch directory; wait for verified HTML, then stop preview with Ctrl-C before exporting:
 
 ```sh
 archify="$archify_dir"
@@ -60,7 +60,7 @@ The probed direct Flatpak binary needed `ARCHIFY_CHROME_NO_SANDBOX=1`. The shell
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/orders-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/diagrams/orders-light.svg">
-    <img src="docs/diagrams/orders-light.svg" alt="Orders and payments tables; each payment references one order, while an order allows zero or more payments.">
+    <img src="docs/diagrams/orders-light.svg" width="592" alt="Orders and payments tables; each payment references one order, while an order allows zero or more payments.">
   </picture>
   <br>
   <sub>Orders and payment references from the project migrations; no row values are shown.</sub>

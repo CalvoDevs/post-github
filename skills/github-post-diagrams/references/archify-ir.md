@@ -10,11 +10,11 @@ for kind in erd architecture sequence workflow; do
 done
 ```
 
-A successful validator receipt says `ok: true`. The examples use `standard` for short, structural IR. Validation checks the SVG structure and composition, but does not prove browser export or visual review; use [export and browser instructions](archify.md) before publishing. Use a portable relative `meta.output` such as `orders.html` in the working directory. Give each node and connection a stable ID.
+A successful validator receipt says `ok: true`. The examples use `standard` for short, structural IR. Use the [compact, colorful rules](compact-colorful.md) for the README; the sequence starter is for linked docs. Validation checks the SVG structure and composition, but does not prove browser export or visual review; use [export and browser instructions](archify.md) before publishing. Use a portable relative `meta.output` such as `orders.html` in the working directory. Give each node and connection a stable ID.
 
 ## ERD · orders and payments
 
-Copy [minimal.erd.json](../assets/examples/minimal.erd.json). Derived from `erd.schema.json` and the orders example. `row` and `col` place table boxes; `references` names both a target entity ID and a column. The foreign key targets `orders.id` and isn't part of the payment key (`identifying: false`). The `from` side in this example has zero or more payments; the `to` side is exactly one order.
+Copy [minimal.erd.json](../assets/examples/minimal.erd.json). Derived from `erd.schema.json` and the orders example. `row` and `col` place table boxes; `tag` gives the two domains distinct renderer accents. `references` names both a target entity ID and a column. The foreign key targets `orders.id` and isn't part of the payment key (`identifying: false`). The `from` side in this example has zero or more payments; the `to` side is exactly one order.
 
 ```json
 {"name":"order_id","type":"bigint","key":"fk","references":"orders.id"}
@@ -44,7 +44,7 @@ Do show the return when the output matters. Don't label an illustration's `y` co
 
 ## Workflow · draft approval
 
-Copy [minimal.workflow.json](../assets/examples/minimal.workflow.json). Derived from `workflow.schema.json` and `agent-tool-call.workflow.json`. This uses schema version 2, not the version 1 of the three samples above. The lane names the responsible role, `col` positions each step, and `mainPath` lists the emphasized route. The branch has an actual edge for “No approval”.
+Copy [minimal.workflow.json](../assets/examples/minimal.workflow.json). Derived from `workflow.schema.json` and `agent-tool-call.workflow.json`. This uses schema version 2, not the version 1 of the three samples above. The lane names the responsible role, `col` positions each step, and `mainPath` lists the emphasized route. `type` gives the author, checks, fixes, and gate distinct hues. The owner uses an exception lane, and the branch has an actual edge for “No approval”.
 
 ```json
 {"id":"decline","from":"gate","to":"hold","label":"No approval","role":"branch"}
