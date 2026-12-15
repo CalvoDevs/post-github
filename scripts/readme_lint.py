@@ -185,8 +185,10 @@ def lint(path, text, register, disabled):
                 report('badge-policy', line, 'Craft badges must not show stars, forks, or downloads.')
             elif style != 'flat-square' and not (style == 'for-the-badge' and 'discord' in unquote(src).lower()):
                 report('badge-policy', line, 'Craft Shields badges use flat-square except the Discord row.')
-        elif register == 'ramonsdev' and (style != 'for-the-badge' or query.get('labelcolor') not in {'1a1020', '14242d'}):
-            report('badge-policy', line, 'Ramonsdev Shields badges use for-the-badge and labelColor 1a1020 or 14242d.')
+        elif register == 'calvodev' and (style != 'for-the-badge' or query.get('labelcolor') not in
+                                         {'050b1a', '0a1428', '1a1020', '14242d'}):
+            report('badge-policy', line,
+                   'CalvoDev Shields badges use for-the-badge and labelColor 050b1a, 0a1428, 1a1020 or 14242d.')
 
     # Post templates put the hero after any branding and badge rows, before the index.
     if header_images:
@@ -225,7 +227,8 @@ def lint(path, text, register, disabled):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, epilog='Exit codes: 0 clean, 1 findings, 2 usage or input error.')
     parser.add_argument('readme', type=Path)
-    parser.add_argument('--register', choices=('craft', 'ramonsdev'), help='Enforce that register’s Shields badge policy.')
+    parser.add_argument('--register', choices=('craft', 'calvodev', 'ramonsdev'),
+                        help='Enforce the register’s Shields badge policy. ramonsdev is a deprecated alias for calvodev.')
     parser.add_argument('--json', action='store_true', help='Print an array of findings with rule, line, and message.')
     parser.add_argument('--disable', action='append', default=[], choices=RULES, metavar='RULE',
                         help='Skip a rule (repeatable): ' + ', '.join(RULES))
@@ -234,7 +237,8 @@ def main():
         text = args.readme.read_text(encoding='utf-8')
     except (OSError, UnicodeError) as error:
         parser.error(str(error))
-    findings = lint(args.readme, text, args.register, set(args.disable))
+    register = 'calvodev' if args.register == 'ramonsdev' else args.register
+    findings = lint(args.readme, text, register, set(args.disable))
     if args.json:
         print(json.dumps(findings, ensure_ascii=False))
     else:

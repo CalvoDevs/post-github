@@ -41,7 +41,7 @@ class ReadmeLint(unittest.TestCase):
             'Why use it', 'Advantages', 'Disadvantages and limitations', 'Requirements',
             'Installation', "What's included", 'Acknowledgements', 'License',
         ]
-        for register in ('craft', 'ramonsdev'):
+        for register in ('craft', 'calvodev'):
             with self.subTest(register=register):
                 template = ROOT / 'templates' / f'README.{register}.md'
                 content = template.read_text(encoding='utf-8')
@@ -60,7 +60,7 @@ class ReadmeLint(unittest.TestCase):
                 self.assertRegex(prompt, r'```text\n\S[^\n]*\n```')
 
     def test_templates_pass_lint_before_asset_paths_are_filled(self):
-        for register in ('craft', 'ramonsdev'):
+        for register in ('craft', 'calvodev'):
             with self.subTest(register=register):
                 template = ROOT / 'templates' / f'README.{register}.md'
                 before = template.read_bytes()
@@ -99,7 +99,7 @@ class ReadmeLint(unittest.TestCase):
             path.write_text('# Project\n\n## License\n\nMIT\n', encoding='utf-8')
             self.check_json(path, ['tagline', 'index-coverage'], '--disable', 'hero-caption')
 
-    def test_ramonsdev_badges_banner_and_hero(self):
+    def test_calvodev_badges_banner_and_hero(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             banner = root / 'banner.svg'
@@ -124,12 +124,32 @@ class ReadmeLint(unittest.TestCase):
 
 MIT
 '''
-            path.write_text(content, encoding='utf-8')
-            self.check_json(path, [], '--register', 'ramonsdev')
-            path.write_text(content.replace('labelColor=1a1020', 'labelColor=ffffff'), encoding='utf-8')
-            self.check_json(path, ['badge-policy'], '--register', 'ramonsdev')
+            expected_finding = ('[{"rule": "badge-policy", "line": 6, "message": "CalvoDev Shields '
+                                'badges use for-the-badge and labelColor 050b1a, 0a1428, 1a1020 or 14242d."}]\n')
+            for register in ('calvodev', 'ramonsdev'):
+                for label in ('050b1a', '0a1428', '1a1020', '14242d', 'ffffff', ''):
+                    with self.subTest(register=register, label=label):
+                        example = content.replace('&labelColor=1a1020', f'&labelColor={label}' if label else '')
+                        path.write_text(example, encoding='utf-8')
+                        before = path.read_bytes()
+                        rejected = label in ('ffffff', '')
+                        result = self.invoke(path, '--register', register, '--json')
+                        self.assertEqual((result.returncode, result.stdout, result.stderr),
+                                         (1, expected_finding, '') if rejected else (0, '[]\n', ''))
+                        self.assertEqual(path.read_bytes(), before)
+                path.write_text(content.replace('style=for-the-badge', 'style=flat-square'), encoding='utf-8')
+                result = self.invoke(path, '--register', register, '--json')
+                self.assertEqual((result.returncode, result.stdout, result.stderr), (1, expected_finding, ''))
+                self.assertEqual(path.read_text(encoding='utf-8'),
+                                 content.replace('style=for-the-badge', 'style=flat-square'))
             path.write_text(content.replace('<sub>Fixture only.</sub>', ''), encoding='utf-8')
-            self.check_json(path, ['hero-caption'], '--register', 'ramonsdev')
+            self.check_json(path, ['hero-caption'], '--register', 'calvodev')
+
+    def test_register_help(self):
+        help_result = self.invoke(FIXTURES / 'pass.md', '--help')
+        self.assertEqual((help_result.returncode, help_result.stderr), (0, ''))
+        self.assertIn('--register {craft,calvodev,ramonsdev}', help_result.stdout)
+        self.assertIn('deprecated alias for calvodev', help_result.stdout)
 
     def test_usage_errors(self):
         fixture = FIXTURES / 'pass.md'

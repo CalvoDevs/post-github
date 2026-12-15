@@ -4,7 +4,7 @@ Use Python 3 and the `readme_lint.py` shipped inside `github-post`; it writes no
 
 ```sh
 python3 "$skill_dir/scripts/readme_lint.py" README.md --register craft
-python3 "$skill_dir/scripts/readme_lint.py" README.md --register ramonsdev --json
+python3 "$skill_dir/scripts/readme_lint.py" README.md --register calvodev --json
 ```
 
 Choose one register; omit `--register` for an explicit hybrid. Run `--disable RULE` once per documented exception. JSON contains objects with `rule`, `line`, and `message`; text uses `path:line: [rule] message`. Exit `0` means clean, `1` means findings, and `2` means invalid invocation or unreadable input. A clean result is `[]` in JSON, no output in text.
@@ -20,7 +20,7 @@ Examples refer to the bundled linter and its failing fixture; style sources are 
 | `relative-target` | `Missing relative target: missing.png` | Commit the intended file beside the README-relative path or correct the link, including `picture` sources. Check case and names. |
 | `image-alt` | `Image needs literal alt text, or explicit empty alt for decoration.` | Add `alt="Hook score 67 (WORKABLE)"` for evidence; use `alt=""` only for decoration, like the redundant icons in SoundCraft's family table. |
 | `hero-caption` | `Give the hero image an adjacent provenance caption.` | Put `<br>` and `<sub>Rendered from a recorded drafting demo.</sub>` directly after the header's last non-Shields image. A nonempty `<figcaption>` or adjacent italic Markdown caption also works. |
-| `badge-policy` | `Craft badges must not show stars, forks, or downloads.` | Use semantic `flat-square` Shields badges; only the craft Discord row may be `for-the-badge`. Ramonsdev requires `for-the-badge` with `labelColor=1a1020` or `14242d`. Check local badges and their claims by hand. |
+| `badge-policy` | `Craft badges must not show stars, forks, or downloads.` | Use semantic `flat-square` Shields badges; only the craft Discord row may be `for-the-badge`. CalvoDev requires `for-the-badge` with `labelColor=050b1a` or `0a1428`; `1a1020` and `14242d` are still accepted for existing READMEs. Check local badges and their claims by hand. |
 | `license-last` | `Move License to the last H2.` | Put Credits before License, or use `## License and credits` as the last H2. Licence and Licencia also match. |
 | `tagline` | `Tagline must be under 120 characters (found 130).` | Put a short bold sentence after the main title and before the first H2, e.g. `**Draft and check your YouTube content before you publish.**` Match About by hand. |
 

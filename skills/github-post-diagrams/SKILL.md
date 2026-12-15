@@ -3,7 +3,7 @@ name: github-post-diagrams
 description: "Trigger: README architecture diagram, workflow diagram, ERD, Mermaid, Archify, diagrama, entidad relación, gráfico para post de GitHub. Choose and render repository diagrams."
 license: MIT
 metadata:
-  author: RamonsDka
+  author: CalvoDev
   version: "2.0"
 ---
 

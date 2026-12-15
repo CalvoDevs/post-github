@@ -3,7 +3,7 @@ name: github-post-lint
 description: "Trigger: README lint, broken links, markdownlint, lychee, revisar README, enlaces rotos, validar post de GitHub. Run the repository post checks."
 license: MIT
 metadata:
-  author: RamonsDka
+  author: CalvoDev
   version: "2.0"
 ---
 
@@ -17,7 +17,7 @@ Do not disable a rule just to clear the report. A host failure is different from
 
 ## Decision Gates
 
-Set `--register craft` or `--register ramonsdev` for a single register. Omit the flag for an explicitly approved hybrid; baseline checks still run.
+Set `--register craft` or `--register calvodev` for a single register. The deprecated `ramonsdev` alias applies the same policy as `calvodev`. Omit the flag for an explicitly approved hybrid; baseline checks still run.
 
 ## Execution Steps
 

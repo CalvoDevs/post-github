@@ -1,6 +1,6 @@
 # Optional publication work
 
-These are proposals, not steps to execute automatically. Sources: [research decisions](https://github.com/RamonsDka/post-github/blob/main/docs/research/decisions.md), [tools survey](https://github.com/RamonsDka/post-github/blob/main/docs/research/tools-survey.md), [SoundCraft releases](https://github.com/storytold/soundcraft/releases) and the [ramonsdev sample](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#diagrams-and-docs). Cost and adoption thresholds below are editorial judgments, not measurements.
+These are proposals, not steps to execute automatically. Sources: [research decisions](https://github.com/RamonsDka/post-github/blob/main/docs/research/decisions.md), [tools survey](https://github.com/RamonsDka/post-github/blob/main/docs/research/tools-survey.md), [SoundCraft releases](https://github.com/storytold/soundcraft/releases) and the [calvodev sample](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#diagrams-and-docs). Cost and adoption thresholds below are editorial judgments, not measurements.
 
 | Proposal | Benefit | Cost | Adopt when |
 | --- | --- | --- | --- |

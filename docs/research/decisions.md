@@ -4,9 +4,9 @@ Post-GitHub will document two README registers, use archify for standalone diagr
 
 ## 1. Keep two README templates (S1)
 
-- **Decision:** Use the [craft and ramonsdev header orders](style-catalog.md#header-anatomy-in-order) as separate templates. Use an English hybrid in the public Post-GitHub README, following the [agent-youtube example](https://github.com/RamonsDka/agent-youtube).
-- **Context:** [obs] The sampled craft layout comes from upstream storytold. RamonsDka's own repos use illustrated banners, a community row and a tested-scope alert. Agent-youtube is an English hybrid.
-- **Consequence:** Choose a register before placing the header, hero and index. Keep the tested-scope and screenshot privacy disclosures when borrowing from ramonsdev; do not attribute the craft layout to RamonsDka.
+- **Decision:** Use the [craft and CalvoDev header orders](style-catalog.md#header-anatomy-in-order) as separate templates. Use an English hybrid in the public Post-GitHub README, following the [Agent-Youtube example](https://github.com/RamonsDka/agent-youtube).
+- **Context:** [obs] The sampled craft layout comes from upstream storytold. The sampled CalvoDev-owned repos use illustrated banners, a community row and a tested-scope alert. Agent-Youtube is an English hybrid.
+- **Consequence:** Choose a register before placing the header, hero and index. Keep the tested-scope and screenshot privacy disclosures when borrowing from CalvoDev, and use the current [CalvoDev community row](style-catalog.md#calvodev). Attribute the craft layout to storytold.
 
 ## 2. Use archify for standalone diagrams (S2)
 

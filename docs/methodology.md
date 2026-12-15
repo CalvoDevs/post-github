@@ -4,7 +4,7 @@ Post-GitHub was planned and recorded with ODD. The task file is [`odd/tasks/post
 
 ## Order of work
 
-1. **Research (T1–T3).** Read the recent READMEs from RamonsDka's own repos and the storytold craft forks, surveyed diagram, capture and lint tools, and saved the result in [`docs/research/`](research/README.md).
+1. **Research (T1–T3).** Compared READMEs from CalvoDev-owned repos (GitHub account `RamonsDka`) and the storytold craft forks. The [style catalog](research/style-catalog.md#header-anatomy-in-order) documents `craft` and `calvodev`; the current CalvoDev template links to [Discord](https://discord.gg/gbRjqCsv7), [YouTube @Calvo-Dev](https://www.youtube.com/@Calvo-Dev) and the [Wiki](https://wiki.rdktech.us/). The diagram, capture and lint survey is in [`docs/research/`](research/README.md).
 2. **Skills, scripts and tests (T4, T4b).** Wrote the five skills, the three Python scripts, the templates and the installer. The scripts and the installer have tests, and the parent accepted T4 only after the suite was green (Log L4). The parent review in Log L4 found the first skills too thin and dependent on the checkout, so T4b moved the templates and scripts into the installed `github-post` skill and added the reference library.
 3. **Real install (T5).** Installed into the real home directory and ran the installed copies from `/tmp` (Log L5).
 4. **This README (T6).** Built only with the installed copies under `~/.agents/skills/github-post/`, as a user would.

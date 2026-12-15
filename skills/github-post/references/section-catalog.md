@@ -113,7 +113,7 @@ Use when a sibling project solves a different, adjacent job. Give each tool a di
 
 ## Guides
 
-Use when readers arrive with different tasks and the index only gives headings. Give each question a guide that answers it. The observed ramonsdev pattern is “Quiero… | Leé” ([style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#body-patterns)).
+Use when readers arrive with different tasks and the index only gives headings. Give each question a guide that answers it. The sampled CalvoDev guide format is “Quiero… | Leé” ([style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#body-patterns)).
 
 ```md
 ## Guides
@@ -128,7 +128,7 @@ Use when readers arrive with different tasks and the index only gives headings. 
 
 ## Tested receipt
 
-Use to state exactly what supports the claims; ramonsdev puts an Important alert near the hero. When the procedure needs more space, add a Testing H2 and link to it from the receipt.
+Use to state exactly what supports the claims; the CalvoDev register puts an Important alert near the hero. When the procedure needs more space, add a Testing H2 and link to it from the receipt.
 
 ```md
 > [!IMPORTANT]

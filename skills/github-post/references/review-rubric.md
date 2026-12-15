@@ -17,7 +17,7 @@ Use during the initial [DIFF-AUDIT](audit-mode.md) and again after authorized ed
 Record a score from 0–18. Do not award full credit for an unverified claim. Judge whether an optional asset earns its place; never add misleading visuals or badges to raise a score. Do not average away a privacy leak, uncertain rights, broken first-use path or failed gate. Fix or report each unresolved item before asking for publication approval.
 
 ```text
-Register: [craft / ramonsdev / explicit hybrid]
+Register: [craft / calvodev / explicit hybrid]
 Score: [0–18], with [item] at [0/1/2] because [observed evidence]
 Gate failures: [exact command and finding, or none]
 Publish decision: [blocked / ready for owner approval]

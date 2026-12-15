@@ -3,7 +3,7 @@ name: github-post
 description: "Trigger: README, sube esto a GitHub, sube esto a gh, súbelo a gh, publica el repo, push to GitHub, upload to GitHub, crear repo, GitHub post, repository landing page, post de GitHub, portada, publicar repositorio. Preflight, audit or plan, recommend, and ask before publishing."
 license: MIT
 metadata:
-  author: RamonsDka
+  author: CalvoDev
   version: "2.0"
 ---
 
@@ -23,7 +23,7 @@ Use for a repository README, landing page or GitHub publication request, even wh
 | --- | --- |
 | README exists | Follow [audit mode](references/audit-mode.md); do not apply the template wholesale. |
 | No README | Plan from the [blueprint](references/structure-blueprint.md), then draft if authorized. |
-| Register unspecified | Use `craft` for a product tour or `ramonsdev` for an own-repo post. Name the base and exceptions for an explicit hybrid. |
+| Register unspecified | Use `craft` for a product tour or `calvodev` for a CalvoDev-owned repository. Name the base and exceptions for an explicit hybrid. |
 | Capability missing | Report what is affected, offer a fallback or an install, and wait for any needed permission. |
 
 ## Execution Steps

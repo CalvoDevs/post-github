@@ -1,6 +1,6 @@
 # GitHub README style catalog (S1)
 
-Use **craft** for the English, screenshot-led storytold register and **ramonsdev** for RamonsDka's illustrated, test-disclosing register. [obs] The [soundcraft fork record](https://api.github.com/repos/RamonsDka/soundcraft) points to storytold; the sampled craft patterns are upstream work. The [agent-youtube repo record](https://api.github.com/repos/RamonsDka/agent-youtube) identifies an original repo, and its [English README](https://github.com/RamonsDka/agent-youtube) is a hybrid.
+Use **craft** for the English, screenshot-led storytold register and **calvodev** for CalvoDev’s illustrated register with a test receipt. [obs] The [soundcraft fork record](https://api.github.com/repos/RamonsDka/soundcraft) points to storytold; the sampled craft patterns are upstream work. The [agent-youtube repo record](https://api.github.com/repos/RamonsDka/agent-youtube) identifies an original repo, and its [English README](https://github.com/RamonsDka/agent-youtube) is a hybrid.
 
 `[obs]` is a source observation, `[inf]` an interpretation, and `[gap]` an item the sample did not verify. The research snapshot is dated 2026-11-28.
 
@@ -22,14 +22,14 @@ Use **craft** for the English, screenshot-led storytold register and **ramonsdev
 10. `[!NOTE]` alert with a bold community welcome and a Discord link.
 11. Centered anchor index covering every H2 in the soundcraft example, with `·` separators and `&amp;` in labels where needed.
 
-### Ramonsdev
+### CalvoDev
 
-[obs] Order from the recurring pattern in [notebooklm-gentle-mcp](https://github.com/RamonsDka/notebooklm-gentle-mcp), [gs3-sidebar](https://github.com/RamonsDka/gs3-sidebar) and [gentle-supervisores](https://github.com/RamonsDka/gentle-supervisores).
+The recommended order below adapts the historical pattern in [notebooklm-gentle-mcp](https://github.com/RamonsDka/notebooklm-gentle-mcp), [gs3-sidebar](https://github.com/RamonsDka/gs3-sidebar) and [gentle-supervisores](https://github.com/RamonsDka/gentle-supervisores).
 
 1. Open `<div align="center">`; show the illustrated `docs/assets/banner.svg` at `width="100%"`.
 2. Add `<br>`, a bold tagline, another `<br>`, then the subtitle.
-3. Add 3–4 badge rows in `for-the-badge` style, with `labelColor=1a1020` (or `14242d`), pink `#ff8fc3`, violet `#c77dff` and green `#7ee0a0`. Link `VERSION` to `CHANGELOG.md`; dynamic badges show stars, workflow status and last commit.
-4. Add the community row: Discord DIF™, Gentleman Programming, YouTube `@RAMONSDK--DEV`, Facebook and RDKTECH.US.
+3. Use `for-the-badge` with navy `labelColor=050b1a` or `0a1428` and the brand accents `#2563eb`, `#3b82f6` and `#22d3ee`. Link a real version to `CHANGELOG.md` and use live endpoints for stars, workflow status and last commit when useful.
+4. Add [CalvoDev Discord](https://discord.gg/gbRjqCsv7), [YouTube @Calvo-Dev](https://www.youtube.com/@Calvo-Dev) and the [CalvoDev Wiki](https://wiki.rdktech.us/).
 5. Add the bold-link index, separated by `&nbsp;•&nbsp;` (for example, `[**Instalar**](docs/install.md)`), then close the centered `</div>`.
 6. Add `---`, then the hero screenshot at `width="92%"` with a `<sub>` caption.
 7. Add an `[!IMPORTANT]` alert covering what was tested, where, and when. The “Qué se probó” / “Dónde se hizo” examples give OS, version, date and a sample answer where relevant.
@@ -42,7 +42,7 @@ Use **craft** for the English, screenshot-led storytold register and **ramonsdev
 
 [obs] The shared Crafting Apps table uses small decorative icons and ends with a Discord invitation. License and credits sections link the dual code licenses, `NOTICE`, `ATTRIBUTION.md` and the separate brand terms in `docs/brand/LICENSE-brand.txt`. Check the brand terms before reusing assets in a fork.
 
-[obs] Ramonsdev READMEs use centered screenshot galleries, 50%/50% captioned pairs, data-source tables, fenced `text` repo trees, and a “Quiero… | Leé” guide table, followed by credits and license. Across the sample, `<details>` holds longer material: model catalogs, installer file changes, direct tool commands and extra test captures.
+[obs] The sampled CalvoDev-owned READMEs use centered screenshot galleries, 50%/50% captioned pairs, data-source tables, fenced `text` repo trees, and a “Quiero… | Leé” guide table, followed by credits and license. Across the sample, `<details>` holds longer material: model catalogs, installer file changes, direct tool commands and extra test captures.
 
 ## Visual assets
 
@@ -50,13 +50,13 @@ Use **craft** for the English, screenshot-led storytold register and **ramonsdev
 
 [obs] Alt text names what a reader needs to identify, including panels, values or the visible verdict. For example, a filmcraft alt description names the Saturn V in the Program monitor and its Launch Complex 39A lower third. Decorative table icons use `alt=""`. Captions explain provenance: SoundCraft synthesized the demo audio; the filmcraft images use public-domain footage such as NASA Apollo 11.
 
-[obs] Ramonsdev distinguishes illustrated `docs/assets/banner.svg` covers from real screenshots such as `notebook-azul.png`. The sample also includes a `flow.svg` diagram and `terminal-gentle-shell.svg` terminal output. Captions identify blur applied to private data.
+[obs] The sampled CalvoDev-owned READMEs distinguish illustrated `docs/assets/banner.svg` covers from real screenshots such as `notebook-azul.png`. The sample also includes a `flow.svg` diagram and `terminal-gentle-shell.svg` terminal output. Captions identify blur applied to private data.
 
 ## Diagrams and docs
 
 [obs] No Mermaid blocks were found in the inspected craft READMEs. [Gridcraft's architecture doc](https://github.com/storytold/gridcraft/blob/main/docs/architecture.md) uses prose, a layer table and a numbered data flow; its README uses screenshots. [Agent-youtube](https://github.com/RamonsDka/agent-youtube) uses a `mermaid` `flowchart LR` for Pi → Agent → Skills/Watch/MCP → YouTube. [Notebooklm-gentle-mcp](https://github.com/RamonsDka/notebooklm-gentle-mcp) embeds `docs/assets/flow.svg` as an image. [gap] No ERD or archify output was observed in the sampled repos. [inf] ERD and archify enter the workflow through S2 rather than a sampled convention.
 
-[obs] Craft keeps flat, kebab-case docs by topic: `architecture.md`, `cli.md`, `mcp.md`, `control-protocol.md`, `releasing.md` and parity notes. The root holds `AGENTS.md`, `ROADMAP.md`, attribution and licenses; support files include `xtask/` and `packaging/`. No `adr/` directory was seen in the inspected repos. Ramonsdev uses guides such as `install.md`, `usage.md`, `troubleshooting.md` and `configuration.md`, with images under `docs/assets/`; root files and directories may include `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `prompts/`, `scripts/` and `tests/`. [Agent-youtube's methodology doc](https://github.com/RamonsDka/agent-youtube/blob/main/docs/methodology.md) links its public `odd/` task file.
+[obs] Craft keeps flat, kebab-case docs by topic: `architecture.md`, `cli.md`, `mcp.md`, `control-protocol.md`, `releasing.md` and parity notes. The root holds `AGENTS.md`, `ROADMAP.md`, attribution and licenses; support files include `xtask/` and `packaging/`. No `adr/` directory was seen in the inspected repos. The sampled CalvoDev-owned repos use guides such as `install.md`, `usage.md`, `troubleshooting.md` and `configuration.md`, with images under `docs/assets/`; root files and directories may include `SECURITY.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `prompts/`, `scripts/` and `tests/`. [Agent-youtube's methodology doc](https://github.com/RamonsDka/agent-youtube/blob/main/docs/methodology.md) links its public `odd/` task file.
 
 ## How screenshots were produced
 
@@ -71,9 +71,9 @@ Use **craft** for the English, screenshot-led storytold register and **ramonsdev
 
 ## Tone and comparison
 
-[obs] Craft uses declarative English, bold feature labels, measured numbers with method tags and scope words such as “pre-alpha”. Second person appears mainly in instructions. Ramonsdev uses Rioplatense voseo (“Creá”, “Mirá”, “Leé”) and explicit limits, such as “Consejo no significa permiso.” The English agent-youtube hybrid keeps the pattern of explaining scope.
+[obs] Craft uses declarative English, bold feature labels, measured numbers with method tags and scope words such as “pre-alpha”. Second person appears mainly in instructions. The CalvoDev samples use Rioplatense voseo (“Creá”, “Mirá”, “Leé”) and explicit limits, such as “Consejo no significa permiso.” The English agent-youtube hybrid keeps the pattern of explaining scope.
 
-| Element | Ramonsdev | Craft |
+| Element | CalvoDev | Craft |
 | --- | --- | --- |
 | Header wrapper | Centered `<div>` and `---` divider | Centered `<p>` blocks and `<br>` spacers |
 | Badges | `for-the-badge`, custom dark labels, live repo badges and community row | `flat-square` semantic and scan badges; standalone larger Discord badge |

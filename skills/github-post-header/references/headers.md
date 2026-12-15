@@ -1,6 +1,6 @@
 # Header recipes
 
-Use the corresponding `assets/templates/README.*.md` inside installed `github-post` (or `templates/` in its source checkout). The registers borrow from [SoundCraft](https://github.com/storytold/soundcraft) and the [ramonsdev style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#ramonsdev). In both, the cover precedes the badges and full H2 index. Fill in the placeholders before linting. Do not use an upstream product name, brand or badge without permission.
+Use the corresponding `assets/templates/README.*.md` inside installed `github-post` (or `templates/` in its source checkout). The registers borrow from [SoundCraft](https://github.com/storytold/soundcraft) and the [CalvoDev style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#calvodev). In both, the cover precedes the badges and full H2 index. Fill in the placeholders before linting. Do not use an upstream product name, brand or badge without permission.
 
 ## Craft
 
@@ -16,12 +16,12 @@ Use the corresponding `assets/templates/README.*.md` inside installed `github-po
 10. Add a `[!NOTE]` with a specific community welcome and an invite, where available.
 11. Center the anchor index; escape `&` as `&amp;` in HTML labels.
 
-## Ramonsdev
+## CalvoDev
 
 1. Open `<div align="center">`, add a full-width cover (`docs/assets/banner.svg` in the template) and its `<sub>` provenance caption.
 2. Add the project H1, bold tagline, `<br>` and short subtitle.
-3. Use separate rows for version linked to CHANGELOG, the stack, and real repository status. All Shields badges use `style=for-the-badge&labelColor=1a1020` (or `14242d` for the blue-black variant). Use pink `ff8fc3`, violet `c77dff`, and green `7ee0a0` for static subject colors or `color` overrides on real stars, CI or last-commit badges; link to the real target. Never spell a made-up count into a static badge.
-4. Add a row of actual community links, then a centered quick-link row of install and other guides. Close the div.
+3. Use separate rows for version linked to CHANGELOG, the stack, and real repository status. Use `style=for-the-badge&labelColor=050b1a` (or `0a1428`), with blue `2563eb` and `3b82f6` and cyan `22d3ee` for static subject colors or `color` overrides. Link stars, CI and last-commit badges to their real targets. Never spell a made-up count into a static badge.
+4. Use the [CalvoDev community row](badges.md#tech-stack-and-community): Discord, YouTube and Wiki. Follow it with a centered row of install and other guide links. Close the div.
 5. Add `---`. Place supplementary result shots (e.g. a 92%-wide terminal or web result) in What it does, with their own provenance captions.
 6. Add `[!IMPORTANT]` with what was tested, where, with which version/OS, and when. Name fixture data and omitted actions.
 7. Place the complete centered H2 anchor index before the body. The quick-link row does not replace the index.

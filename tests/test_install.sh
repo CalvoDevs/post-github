@@ -56,9 +56,10 @@ for dest in "$POST_GITHUB_AGENTS_SKILLS_DIR" "$POST_GITHUB_CLAUDE_SKILLS_DIR"; d
     }
     [[ $help == "usage: $script.py "* && ! -s $scratch/stderr ]]
   done
-  for register in craft ramonsdev; do
+  for register in craft calvodev; do
     cmp -- "$root/templates/README.$register.md" "$installed/assets/templates/README.$register.md"
   done
+  [[ ! -e $installed/assets/templates/README.ramonsdev.md && ! -L $installed/assets/templates/README.ramonsdev.md ]]
 done
 printf 'PASS: both installed toolkits run outside the checkout and include both README templates\n'
 

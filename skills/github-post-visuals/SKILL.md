@@ -3,7 +3,7 @@ name: github-post-visuals
 description: "Trigger: README cover, screenshot, social preview, portada, captura de terminal, imagen para post de GitHub. Capture and check README images."
 license: MIT
 metadata:
-  author: RamonsDka
+  author: CalvoDev
   version: "2.0"
 ---
 

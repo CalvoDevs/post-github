@@ -3,7 +3,7 @@ name: github-post-stack
 description: "Trigger: README stack diagram, tech stack, service topology, what is it built with, how services connect, diagrama de stack, stack tecnológico. Render a compact logo-first map."
 license: MIT
 metadata:
-  author: RamonsDka
+  author: CalvoDev
   version: "2.0"
 ---
 

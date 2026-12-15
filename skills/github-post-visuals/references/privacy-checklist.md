@@ -1,6 +1,6 @@
 # Image privacy checklist
 
-Follow the sample in [gentle-supervisores' screenshot docs](https://github.com/RamonsDka/gentle-supervisores/blob/main/docs/screenshots.md): fake data, open the rendered PNG, label fixture versus real, verify every link. The [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#how-screenshots-were-produced) also records ramonsdev blur disclosures.
+Follow the sample in [gentle-supervisores' screenshot docs](https://github.com/RamonsDka/gentle-supervisores/blob/main/docs/screenshots.md): fake data, open the rendered PNG, label fixture versus real, verify every link. The [style catalog](https://github.com/RamonsDka/post-github/blob/main/docs/research/style-catalog.md#how-screenshots-were-produced) also records calvodev blur disclosures.
 
 - **Before capture:** Start in a fake profile or demo workspace. Use invented fixture records, a clean prompt and no account session. Close unrelated tabs and windows; hide notifications. For terminal captures check the prompt, working directory, stdout and stderr. Prefer a new capture if a secret appears; metadata stripping or blur doesn't make a leaked secret safe.
 - **Review pixels:** Open the entire output at full size. Check title bar, tabs, address bar, panel edges, miniatures, prompts, badge URLs and frames of any animation. Look for home directories, usernames, credentials, account IDs, internal hosts, QR codes, conversations and filenames.

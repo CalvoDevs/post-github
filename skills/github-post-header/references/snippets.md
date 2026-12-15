@@ -47,7 +47,7 @@ Do add a visible provenance caption. Don't use only an `alt` attribute to distin
 
 ## All five alert types
 
-Keep alerts outside HTML wrappers where GitHub can parse them. Use a blank line between alerts. NOTE is adapted from Agent-Youtube; IMPORTANT follows the ramonsdev test receipt. TIP, WARNING and CAUTION illustrate GitHub's alert roles; they are not a mandate to use them all.
+Keep alerts outside HTML wrappers where GitHub can parse them. Use a blank line between alerts. NOTE is adapted from Agent-Youtube; IMPORTANT follows the calvodev test receipt. TIP, WARNING and CAUTION illustrate GitHub's alert roles; they are not a mandate to use them all.
 
 ```md
 > [!NOTE]
