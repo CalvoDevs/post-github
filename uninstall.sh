@@ -8,7 +8,8 @@ for arg in "$@"; do
     --help|-h)
       printf '%s\n' 'Usage: bash uninstall.sh [--dry-run]' \
         'Use the same destination and state overrides as install.sh.' \
-        'Remove owned skills and optional tools; keep pre-existing skills or those with edited files, including scripts and templates.'
+        'Remove owned, unmodified skills, Archify and stack-diagram checkouts, and owned optional tools.' \
+        'Keep pre-existing skills and those with edited files, including scripts and templates.'
       exit 0 ;;
     *) printf 'Unknown option: %s\n' "$arg" >&2; exit 2 ;;
   esac
@@ -35,11 +36,13 @@ for destination in "$agent_dir" "$claude_dir"; do
   fi
 done
 
-if owns archify-checkout && [[ ! -L $vendor && -d $vendor/.git ]] &&
-   [[ $(git -C "$vendor" rev-parse HEAD) == "$pin" && -z $(git -C "$vendor" status --porcelain --ignored) ]] &&
-   [[ ! -L $agent_dir/archify && ! -L $claude_dir/archify ]]; then
+if clean_owned_checkout "$vendor" "$pin" archify-checkout && [[ ! -L $agent_dir/archify && ! -L $claude_dir/archify ]]; then
   run rm -r -- "$vendor"
   run rm -- "$state/archify-checkout"
+fi
+if clean_owned_checkout "$stack_vendor" "$stack_pin" stack-diagram-checkout; then
+  run rm -r -- "$stack_vendor"
+  run rm -- "$state/stack-diagram-checkout"
 fi
 
 for tool in mmdc markdownlint-cli2 shot-scraper lychee oxipng freeze; do

@@ -5,6 +5,8 @@ claude_dir=${POST_GITHUB_CLAUDE_SKILLS_DIR:-"$HOME/.claude/skills"}
 state=${XDG_STATE_HOME:-"$HOME/.local/state"}/post-github
 vendor=$root/vendor/archify
 pin=d6b0f71f25a3337ed2fcd09c973cacf67be7baba
+stack_vendor=$root/vendor/stack-diagram
+stack_pin=7165b892bfabc6541da626d64e2821d6e007f971
 freeze_version=0.2.2
 marker=.post-github-owned
 dry=0
@@ -19,6 +21,32 @@ run() {
   else
     "$@"
   fi
+}
+
+install_checkout() {
+  local checkout=$1 revision=$2 upstream=$3 subtree=$4 receipt=$5
+  if exists "$checkout"; then
+    if [[ -L $checkout || ! -d $checkout/.git || $(git -C "$checkout" rev-parse HEAD) != "$revision" || ! -f $checkout/$subtree/SKILL.md ]]; then
+      printf 'Refusing to replace the existing checkout at %s\n' "$checkout" >&2
+      exit 1
+    fi
+  elif ((dry)); then
+    printf 'Sparse checkout %s@%s (%s/) into %s\n' "$upstream" "$revision" "$subtree" "$checkout"
+  else
+    mkdir -p -- "$checkout"
+    git -C "$checkout" init -q
+    git -C "$checkout" remote add origin "https://github.com/$upstream.git"
+    git -C "$checkout" sparse-checkout set "$subtree"
+    git -C "$checkout" fetch --depth=1 --filter=blob:none origin "$revision"
+    git -C "$checkout" checkout --detach FETCH_HEAD
+    record "$receipt"
+  fi
+}
+
+clean_owned_checkout() {
+  local checkout=$1 revision=$2 receipt=$3
+  owns "$receipt" && [[ ! -L $checkout && -d $checkout/.git ]] &&
+    [[ $(git -C "$checkout" rev-parse HEAD) == "$revision" && -z $(git -C "$checkout" status --porcelain --ignored) ]]
 }
 
 owned_skill() {

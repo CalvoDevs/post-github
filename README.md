@@ -14,16 +14,16 @@
 <p align="center"><b>Plan, illustrate and check a GitHub README before you publish it.</b></p>
 
 <p align="center">
-  Five agent skills for Pi / Gentle Shell and Claude Code, with templates, three Python scripts and a pinned Archify checkout. They encode two README styles: the storytold craft READMEs and RamonsDka's own. This README was built with them.
+  Six agent skills for Pi / Gentle Shell and Claude Code, with README templates and pinned Archify and stack-diagram checkouts. They encode two README styles: the storytold craft READMEs and RamonsDka's own. This README was built with them.
 </p>
 
 <p align="center">
   <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
-  <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-ff8fc3?style=flat-square"></a>
-  <a href="#the-five-skills"><img alt="5 skills" src="https://img.shields.io/badge/5%20skills-c77dff?style=flat-square"></a>
+  <a href="CHANGELOG.md"><img alt="Version 2.0.0" src="https://img.shields.io/badge/version-2.0.0-ff8fc3?style=flat-square"></a>
+  <a href="#the-six-skills"><img alt="6 skills" src="https://img.shields.io/badge/6%20skills-c77dff?style=flat-square"></a>
   <img alt="Claude Code and Pi skills" src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Pi-skills-24242a?style=flat-square">
   <img alt="Python 3 scripts: standard library only" src="https://img.shields.io/badge/Python%203-stdlib%20only-3776AB?style=flat-square">
-  <a href="#how-it-works"><img alt="Diagrams: Archify, pinned" src="https://img.shields.io/badge/diagrams-Archify%20pinned-7ee0a0?style=flat-square"></a>
+  <a href="#how-it-works"><img alt="Diagrams: Archify and stack-diagram, pinned" src="https://img.shields.io/badge/diagrams-2%20pinned%20tools-7ee0a0?style=flat-square"></a>
   <a href="docs/methodology.md#real-install-verification"><img alt="Status: tested on Linux" src="https://img.shields.io/badge/status-tested%20on%20Linux-28734e?style=flat-square"></a>
 </p>
 
@@ -49,7 +49,7 @@
 </p>
 
 > [!IMPORTANT]
-> **What was tested:** the real-home install (skills, toolkit, Archify link), the 9-test unittest suite, Archify validation and SVG export of the three diagrams below, `render.py` for every PNG here, and `readme_lint.py`, markdownlint-cli2 and lychee (offline) on this README.
+> **What was tested for 0.1.0:** the real-home install (skills, toolkit, Archify link), the 9-test unittest suite, Archify validation and SVG export of the three diagrams below, `render.py` for every PNG here, and `readme_lint.py`, markdownlint-cli2 and lychee (offline) on this README.
 >
 > **Where and when:** Linux, 2026-11-28. Python 3.12.3, Node.js v24.21.0, Archify `d6b0f71`, Flatpak Google Chrome, freeze v0.2.2, mmdc 12.2.0, markdownlint-cli2 0.24.2, lychee 0.24.2, oxipng 10.2.1, shot-scraper 1.12.
 >
@@ -58,7 +58,7 @@
 <p align="center">
   <a href="#what-it-does">What it does</a> ·
   <a href="#the-two-registers">The two registers</a> ·
-  <a href="#the-five-skills">The five skills</a> ·
+  <a href="#the-six-skills">The six skills</a> ·
   <a href="#toolkit">Toolkit</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#data-model">Data model</a> ·
@@ -76,7 +76,9 @@
 
 Ask your agent for a README, a cover, a diagram or a lint pass. The skills tell it which header order to follow, which badges are allowed, how to caption a screenshot, when an ERD is worth drawing and which checks to run before you publish. The scripts do the mechanical parts: `readme_lint.py` checks structure, `render.py` turns local HTML into a PNG with headless Chrome, and `diagram.py` exports an Archify diagram as dark and light SVGs.
 
-Everything on this page came out of that toolkit: the cover, the [screenshots](#screenshots), the three diagrams and the final lint run. [Methodology](docs/methodology.md#how-the-readme-assets-were-made) lists the command behind each file.
+For a new README, the [structure blueprint](skills/github-post/references/structure-blueprint.md) sets the order: cover, verified badges and index, then purpose, usage, trade-offs and installation, with License last. It covers manual and agent-assisted setup. For an existing README, [incremental audit mode](skills/github-post/references/audit-mode.md) scores what's there and patches only authorized findings. A full rewrite needs a reason and separate approval.
+
+The cover, [screenshots](#screenshots) and three diagrams on this page come from the original toolkit build. [Methodology](docs/methodology.md#how-the-readme-assets-were-made) lists the command behind each file.
 
 ## The two registers
 
@@ -95,16 +97,17 @@ A register is the set of header and tone conventions a README follows. The skill
 
 This README is the English hybrid that [Agent-Youtube](https://github.com/RamonsDka/agent-youtube) set: a craft opening, a ramonsdev community row, and the tested receipt above. The [style catalog](docs/research/style-catalog.md) has the full header order for both registers.
 
-## The five skills
+## The six skills
 
 Each skill is a `SKILL.md` with a short contract and links to its reference guides. Ask for one by name, or let the agent route from the trigger words.
 
 | Skill | Use it to | References |
 | --- | --- | --- |
-| [`github-post`](skills/github-post/SKILL.md) | Plan and verify a whole README; ships the scripts and templates | workflow, section catalog, review rubric, proposals |
+| [`github-post`](skills/github-post/SKILL.md) | Plan or audit a README before publication; ships the toolkit | blueprint, preflight, audit mode, asset sources, proposals |
 | [`github-post-header`](skills/github-post-header/SKILL.md) | Build the first screen: logo, tagline, badges, hero, index | header recipes, badges, snippets |
 | [`github-post-visuals`](skills/github-post-visuals/SKILL.md) | Make covers, terminal stills, screenshots and social previews | capture, cover design, alt text and captions, privacy checklist, optimization, terminal captures |
-| [`github-post-diagrams`](skills/github-post-diagrams/SKILL.md) | Choose a diagram and render it with Archify or Mermaid | choosing, Archify, IR starters, Mermaid, embedding |
+| [`github-post-diagrams`](skills/github-post-diagrams/SKILL.md) | Render a compact architecture, workflow or ERD with Archify or Mermaid | diagram choice, size and palette, IR starters, embedding |
+| [`github-post-stack`](skills/github-post-stack/SKILL.md) | Draw a logo-first technology map and generate fallback icons | [stack-diagram recipe](skills/github-post-stack/references/stack-diagram.md) |
 | [`github-post-lint`](skills/github-post-lint/SKILL.md) | Run the structure, Markdown and link checks | lint rule IDs, configs, Actions example |
 
 ## Toolkit
@@ -117,13 +120,14 @@ The installer copies three scripts and five templates into the installed `github
 | `render.py page.htm out.png --size 1600x800` | Renders local HTML to PNG with headless Chrome, including the Flatpak Chrome binary | 0 rendered, 1 failed, 2 usage |
 | `diagram.py src/x.erd.json docs/diagrams/x` | Exports `x-dark.svg` and `x-light.svg` from Archify JSON IR | 0 exported, 1 failed, 2 usage |
 
-Templates: `README.craft.md`, `README.ramonsdev.md`, `cover.htm` (1600×800), `social-preview.htm` (1280×640) and `screenshot.htm` (1200×800).
+Templates: `README.craft.md`, `README.ramonsdev.md`, `cover.htm` (1600×800), `social-preview.htm` (1280×640) and `screenshot.htm` (1200×800). The installed `github-post-stack` skill also includes `scripts/fallback_icon.py`, a standard-library script that generates an SVG monogram when no usable icon exists.
 
 External tools, with the verdicts from the [tools survey](docs/research/tools-survey.md). `install.sh --with-tools` installs the ones marked *with-tools* if they are missing.
 
 | Tool | Role | Status |
 | --- | --- | --- |
 | [Archify](https://github.com/tt-a1i/archify) | Architecture, workflow and ERD SVGs | ADOPT, installed by default (pinned) |
+| [stack-diagram](https://github.com/caru-ini/stack-diagram) | Logo-first stack maps as light and dark PNGs | Installed by default (pinned); see the [rendering prerequisites](skills/github-post-stack/references/stack-diagram.md#preflight) |
 | Headless Chrome | Renders covers, captures and Archify exports | ADOPT, uses your existing Chrome |
 | [freeze](https://github.com/charmbracelet/freeze) | Terminal and code stills | ADOPT, *with-tools* |
 | [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli) (`mmdc`) | Static Mermaid SVGs | ADOPT, *with-tools* |
@@ -137,6 +141,8 @@ External tools, with the verdicts from the [tools survey](docs/research/tools-su
 ## How it works
 
 The skills hold the rules. The references, templates and scripts carry them out, and the external tools write or check the files that end up in your repository.
+
+The [compact, colorful Archify rule](skills/github-post-diagrams/references/compact-colorful.md) allows at most one architecture, workflow or ERD figure of each kind. Its two themes count as one figure. Use color to distinguish roles, no more than eight nodes, and an embed width of at most 720 px. Use `github-post-stack` when logos explain the stack better: it caps the map at eight nodes and each optimized PNG at 250,000 bytes. The diagrams below document the original build.
 
 <p align="center">
   <picture>
@@ -173,15 +179,15 @@ There is no database. This ERD models the skill pack's own files to show what re
 
 ## Getting started
 
-You need Bash, Git, Python 3, Node.js 18 or newer and Chrome or Chromium. Archify needs no `npm install`.
+You need Bash, Git, Python 3, Node.js 18 or newer and Chrome or Chromium. Archify needs no `npm install`. Rendering stack maps requires Python 3.9+, `oxipng` and a working browser route. See the [stack-diagram preflight](skills/github-post-stack/references/stack-diagram.md#preflight) for Playwright or the local Chrome alternative.
 
 ```bash
 git clone https://github.com/RamonsDka/post-github && cd post-github
 bash install.sh --dry-run    # print every action, write nothing
-bash install.sh              # skills, toolkit and the pinned Archify checkout
+bash install.sh              # skills, toolkit and pinned diagram checkouts
 ```
 
-Start a new Pi or Claude Code session so the skills are discovered. `SKIP_ARCHIFY=1` installs the five skills alone.
+Start a new Pi or Claude Code session so the skills are discovered. Set `SKIP_ARCHIFY=1` or `SKIP_STACK_DIAGRAM=1` to skip the corresponding checkout. Set both to copy the skills and toolkit without fetching either checkout.
 
 For the optional CLIs, run `bash install.sh --with-tools`. It uses an npm prefix in `~/.local` for mmdc and markdownlint-cli2, `uv tool install` for shot-scraper, Cargo for lychee and oxipng, and a checksum-verified freeze release.
 
@@ -194,22 +200,27 @@ For the optional CLIs, run `bash install.sh --with-tools`. It uses an npm prefix
 | Location | Change |
 | --- | --- |
 | `vendor/archify/` | Sparse checkout of `tt-a1i/archify` at `d6b0f71`, only the `archify/` directory. Gitignored. |
-| `~/.agents/skills/` and `~/.claude/skills/` | Copies the five `github-post*` skills, adds the scripts and templates to `github-post`, and links `archify` to the vendor checkout. |
-| `~/.local/state/post-github/` | Receipts for what the installer created, so `uninstall.sh` removes only those. |
+| `vendor/stack-diagram/` | Sparse checkout of `caru-ini/stack-diagram` at `7165b89`, using the `skills/stack-diagram/` subtree. Gitignored. The wrapper uses it directly; there is no separate global `stack-diagram` skill link. |
+| `~/.agents/skills/` and `~/.claude/skills/` | Copies the six `github-post*` skills, adds the scripts and templates to `github-post`, and links `archify` to the vendor checkout. |
+| `~/.local/state/post-github/` | Receipts for what the installer created, so `uninstall.sh` can remove owned, unmodified checkouts and owned optional tools. |
 
-Existing or locally edited skill directories are kept, not overwritten. Override the destinations with `POST_GITHUB_AGENTS_SKILLS_DIR` and `POST_GITHUB_CLAUDE_SKILLS_DIR`. Preview removal with `bash uninstall.sh --dry-run`.
+Existing or locally edited skill directories are kept, not overwritten. Before updating a checkout used for a previous install, preview removal with `bash uninstall.sh --dry-run` and uninstall from that checkout at the previously installed version. Review any skills the uninstaller keeps before reinstalling. Override the destinations with `POST_GITHUB_AGENTS_SKILLS_DIR` and `POST_GITHUB_CLAUDE_SKILLS_DIR`.
 
 </details>
 
 ## Usage
 
-Ask your agent in plain language. For example:
+Say "sube esto a GitHub" or "upload this to GitHub" to start `github-post`. It runs [capability preflight](skills/github-post/references/capability-preflight.md) for screenshots, image generation, web lookups and GitHub access. It reports what's missing and suggests alternatives before using the network or installing anything. The [asset catalog](skills/github-post/references/resources.md) lists sources and attribution checks for icons, badges and images. The skill asks for approval before creating a repo or pushing.
+
+You can also ask for a README directly:
 
 > Use `github-post` to write the README for this repo in the ramonsdev register. Render a cover, capture the test run, and lint it before showing me.
 
 Or for a single diagram:
 
 > Use `github-post-diagrams` to draw an ERD from `migrations/`, dark and light, and embed it with a caption.
+
+> Use `github-post-stack` to draw a small logo map of the web app, API and worker. Verify their connections in the repo.
 
 <details>
 <summary>Run the scripts directly</summary>
@@ -277,10 +288,11 @@ Terminal output from the 2026-11-28 build, rendered with `render.py` from the [c
 ## Credits
 
 - [Archify](https://github.com/tt-a1i/archify) by tt-a1i, Apache-2.0, pinned to [`d6b0f71`](https://github.com/tt-a1i/archify/tree/d6b0f71f25a3337ed2fcd09c973cacf67be7baba/archify). It draws all three diagrams on this page.
+- [stack-diagram](https://github.com/caru-ini/stack-diagram) by caru-ini, MIT, pinned to [`7165b89`](https://github.com/caru-ini/stack-diagram/tree/7165b892bfabc6541da626d64e2821d6e007f971/skills/stack-diagram). It supplies the stack-map template and rendering scripts.
 - The storytold craft READMEs ([SoundCraft](https://github.com/storytold/soundcraft) and its sibling apps) are the style reference for the craft register. Their names and brand marks belong to their authors and are not used here.
 - [Shields.io](https://shields.io/) serves the badges.
 - [freeze](https://github.com/charmbracelet/freeze) (MIT), [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli), [shot-scraper](https://github.com/simonw/shot-scraper) (Apache-2.0), [lychee](https://github.com/lycheeverse/lychee) (Apache-2.0/MIT), [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) (MIT) and [oxipng](https://github.com/shssoichiro/oxipng) (MIT) are installed separately and keep their own licenses.
 
 ## License
 
-Post-GitHub is released under the [MIT License](LICENSE). The Archify checkout in `vendor/` keeps its own license and notices.
+Post-GitHub is released under the [MIT License](LICENSE). The Archify and stack-diagram checkouts in `vendor/` retain their own licenses and notices. Stack-diagram's fonts and logos have [separate terms](skills/github-post-stack/references/stack-diagram.md#github-embed-and-attribution).

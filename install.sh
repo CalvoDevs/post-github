@@ -10,7 +10,8 @@ for arg in "$@"; do
     --help|-h)
       printf '%s\n' 'Usage: bash install.sh [--dry-run] [--with-tools]' \
         'Copy Post-GitHub skills, authoring scripts and templates. Override destinations with POST_GITHUB_AGENTS_SKILLS_DIR' \
-        'and POST_GITHUB_CLAUDE_SKILLS_DIR. Set SKIP_ARCHIFY=1 to skip the pinned checkout.' \
+        'and POST_GITHUB_CLAUDE_SKILLS_DIR. Set SKIP_ARCHIFY=1 or SKIP_STACK_DIAGRAM=1' \
+        'to skip the corresponding pinned vendor checkout.' \
         '--with-tools installs missing optional CLI tools in user-level locations.'
       exit 0 ;;
     *) printf 'Unknown option: %s\n' "$arg" >&2; exit 2 ;;
@@ -20,22 +21,10 @@ done
 if ((dry)); then printf 'Dry run: no files will be written.\n'; fi
 
 if [[ ${SKIP_ARCHIFY:-0} != 1 ]]; then
-  if exists "$vendor"; then
-    if [[ -L $vendor || ! -d $vendor/.git || $(git -C "$vendor" rev-parse HEAD) != "$pin" || ! -f $vendor/archify/SKILL.md ]]; then
-      printf 'Refusing to replace the existing checkout at %s\n' "$vendor" >&2
-      exit 1
-    fi
-  elif ((dry)); then
-    printf 'Sparse checkout tt-a1i/archify@%s (archify/) into %s\n' "$pin" "$vendor"
-  else
-    mkdir -p -- "$vendor"
-    git -C "$vendor" init -q
-    git -C "$vendor" remote add origin https://github.com/tt-a1i/archify.git
-    git -C "$vendor" sparse-checkout set archify
-    git -C "$vendor" fetch --depth=1 --filter=blob:none origin "$pin"
-    git -C "$vendor" checkout --detach FETCH_HEAD
-    record archify-checkout
-  fi
+  install_checkout "$vendor" "$pin" tt-a1i/archify archify archify-checkout
+fi
+if [[ ${SKIP_STACK_DIAGRAM:-0} != 1 ]]; then
+  install_checkout "$stack_vendor" "$stack_pin" caru-ini/stack-diagram skills/stack-diagram stack-diagram-checkout
 fi
 
 for destination in "$agent_dir" "$claude_dir"; do

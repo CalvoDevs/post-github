@@ -2,7 +2,7 @@
 
 ## Resolve the pinned upstream
 
-The installer checkout belongs at `<post-github-root>/vendor/stack-diagram`, with the `skills/stack-diagram/` subtree from [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) at `7165b892bfabc6541da626d64e2821d6e007f971`. Run the scripts there; the wrapper does not ship a copy. Set `skill_dir` to the absolute directory of this skill. Resolve the vendor path from the installer marker (which holds the Post-GitHub root) or from the in-repo skill path. Do not resolve it relative to the repo whose README you are editing.
+The installer checkout belongs at `<post-github-root>/vendor/stack-diagram`, with the `skills/stack-diagram/` subtree from [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) at `7165b892bfabc6541da626d64e2821d6e007f971`. Run the scripts there; the wrapper does not ship a copy or register the upstream skill separately. Set `SKIP_STACK_DIAGRAM=1` to install the wrapper without fetching the checkout. Set `skill_dir` to the absolute directory of this skill. Resolve the vendor path from the installer marker (which holds the Post-GitHub root) or from the in-repo skill path. Do not resolve it relative to the repo whose README you are editing.
 
 ```sh
 if [ -f "$skill_dir/.post-github-owned" ]; then

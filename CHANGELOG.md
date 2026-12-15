@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 - 2026-12-15
+
+- Added `github-post-stack` for compact logo maps with light and dark PNGs and generated SVG monograms for missing icons. The installer fetches the pinned stack-diagram subtree unless `SKIP_STACK_DIAGRAM=1`; the uninstaller removes owned, unmodified checkouts.
+- Limited README Archify embeds to one small, colorful figure per diagram kind, with budget warnings on export.
+- Added a README structure blueprint, asset-source catalog, incremental audit mode and capability preflight. Requests such as "sube esto a GitHub" start the checks; publishing still needs explicit approval.
+
 ## 0.1.0 - 2026-11-28
 
 First public version.
