@@ -24,7 +24,7 @@ Workspace: ~/p/post-github, branch feat/readme-skills-v2. Previous feature: odd/
 - T4 [all] installer, tests, README/CHANGELOG, global reinstall + verify — writer — commit: bffda6c
 - T5 [S8] integrate metrics, Badges4, md-badges, shieldcn into badge/resource references — writer — commit: a27f07a
 - T6 [S9] CalvoDev identity across skills, templates, register, research docs — writer — commit: 6ef78b7
-- T7 [S8,S9,S10] audit and upgrade the repo README with CalvoDev brand assets, cover, compact diagrams, stack diagram, badges — writer — commit:
+- T7 [S8,S9,S10] audit and upgrade the repo README with CalvoDev brand assets, cover, compact diagrams, stack diagram, badges — writer — commit: 2b5f483
 - T8 [S10] full checks, global reinstall, merge and push to GitHub, repo metadata — parent — commit:
 
 ## Log
